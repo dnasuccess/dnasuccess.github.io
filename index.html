@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DNA SUCCESS — Catalog Quà Tết 2027</title>
+<style>
+  :root{
+    --red:#8c1515; --red-deep:#6e0f0f; --gold:#e3c05a; --gold-deep:#c79a3a;
+    --cream:#fbf3df; --ink:#3a0d0d;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+  html{scroll-behavior:smooth}
+  body{font-family:"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;
+    background:
+      radial-gradient(130% 60% at 50% -10%, #a51d1d 0%, var(--red) 42%, var(--red-deep) 100%) fixed;
+    color:var(--cream);min-height:100vh;padding-bottom:84px}
+  /* Header */
+  header{position:sticky;top:0;z-index:30;
+    background:linear-gradient(180deg,#7a1010 0%,#6e0f0f 100%);
+    border-bottom:2px solid var(--gold-deep);
+    box-shadow:0 6px 18px rgba(0,0,0,.35);
+    padding:10px 16px;display:flex;align-items:center;justify-content:center;gap:10px}
+  .brand{font-weight:800;letter-spacing:3px;font-size:19px;
+    background:linear-gradient(180deg,#fff2c4,var(--gold) 55%,var(--gold-deep));
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+    text-shadow:0 1px 0 rgba(0,0,0,.15)}
+  .brand small{display:block;text-align:center;letter-spacing:4px;font-size:9px;
+    font-weight:600;color:#f3dca0;-webkit-text-fill-color:#f3dca0;margin-top:2px}
+  /* Hero */
+  .hero{text-align:center;padding:26px 18px 10px}
+  .hero .kviet{font-size:13px;letter-spacing:6px;color:var(--gold);font-weight:700}
+  .hero h1{font-size:30px;margin:8px 0 4px;font-weight:800;color:#fff;
+    text-shadow:0 2px 10px rgba(0,0,0,.4)}
+  .hero h1 b{background:linear-gradient(180deg,#fff2c4,var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .hero p{font-size:13px;color:#f1d9a6;max-width:520px;margin:6px auto 0;line-height:1.5}
+  .divider{display:flex;align-items:center;justify-content:center;gap:12px;margin:18px auto;max-width:520px}
+  .divider::before,.divider::after{content:"";height:1px;flex:1;
+    background:linear-gradient(90deg,transparent,var(--gold-deep),transparent)}
+  .divider span{color:var(--gold);font-size:14px}
+  /* Pages */
+  .pages{max-width:640px;margin:0 auto;padding:0 12px}
+  .page{margin:14px 0;border-radius:12px;overflow:hidden;
+    border:1px solid rgba(227,192,90,.45);
+    box-shadow:0 10px 26px rgba(0,0,0,.35);background:#5e0d0d;cursor:zoom-in}
+  .page img{display:block;width:100%;height:auto}
+  .page.cover{border-color:var(--gold);box-shadow:0 14px 34px rgba(0,0,0,.5)}
+  /* CTA bar */
+  .cta{position:fixed;left:0;right:0;bottom:0;z-index:40;display:flex;gap:10px;
+    padding:10px 14px;background:linear-gradient(180deg,#6e0f0f,#570a0a);
+    border-top:2px solid var(--gold-deep);box-shadow:0 -6px 18px rgba(0,0,0,.4)}
+  .cta a{flex:1;text-align:center;text-decoration:none;font-weight:800;font-size:15px;
+    padding:13px 8px;border-radius:12px;letter-spacing:.5px}
+  .cta .call{background:linear-gradient(180deg,#f2d06a,var(--gold-deep));color:#4a1010;
+    box-shadow:0 4px 0 #9b741f}
+  .cta .zalo{background:#0b1f3a;color:#9ec6ff;border:1px solid #2f5aa0}
+  /* Footer */
+  footer{text-align:center;padding:24px 18px 10px;color:#f0d49c;font-size:12.5px;line-height:1.7}
+  footer .f-brand{font-weight:800;letter-spacing:3px;color:var(--gold);font-size:16px;margin-bottom:6px}
+  /* Lightbox */
+  #lb{position:fixed;inset:0;background:rgba(10,2,2,.94);z-index:60;display:none;
+    align-items:center;justify-content:center;padding:14px}
+  #lb.on{display:flex}
+  #lb img{max-width:100%;max-height:92vh;border-radius:8px;border:1px solid var(--gold-deep)}
+  #lb .x{position:absolute;top:14px;right:16px;color:var(--gold);font-size:30px;font-weight:700}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">DNA&nbsp;SUCCESS<small>CATALOG QUÀ TẾT 2027</small></div>
+</header>
+
+<section class="hero">
+  <div class="kviet">ĐINH MÙI · XUÂN 2027</div>
+  <h1>Set Quà Tết <b>Cao Cấp</b></h1>
+  <p>Bộ sưu tập quà biếu thượng hạng — hạt điều, trà, bánh, rượu vang & socola nhập khẩu.
+     Gắn kết yêu thương, trao gửi tài lộc đầu xuân.</p>
+  <div class="divider"><span>✦ ❀ ✦</span></div>
+</section>
+
+<main class="pages" id="pages"></main>
+
+<footer>
+  <div class="f-brand">DNA SUCCESS</div>
+  <div>📍 B TT 11-7 · Himlam Vạn Phúc · Hà Đông · Hà Nội</div>
+  <div>☎ 0967.057.863 &nbsp;•&nbsp; 0335.116.626</div>
+  <div style="margin-top:10px;opacity:.7;font-size:11px">Catalog Quà Tết 2027 · Giá tham khảo, liên hệ để nhận báo giá mới nhất</div>
+</footer>
+
+<nav class="cta">
+  <a class="call" href="tel:0967057863">📞 Gọi đặt quà</a>
+  <a class="zalo" href="https://zalo.me/0967057863">💬 Zalo tư vấn</a>
+</nav>
+
+<div id="lb"><span class="x">×</span><img id="lbimg" alt=""></div>
+
+<script>
+  const N=47, pages=document.getElementById('pages');
+  for(let i=1;i<=N;i++){
+    const d=document.createElement('div');
+    d.className='page'+(i===1?' cover':'');
+    const img=new Image();
+    img.loading= i<=2 ? 'eager':'lazy';
+    img.src='pages/page_'+String(i).padStart(2,'0')+'.jpg';
+    img.alt='Trang '+i;
+    d.appendChild(img);
+    d.onclick=()=>{lbimg.src=img.src;lb.classList.add('on')};
+    pages.appendChild(d);
+  }
+  const lb=document.getElementById('lb'),lbimg=document.getElementById('lbimg');
+  lb.onclick=()=>lb.classList.remove('on');
+</script>
+</body>
+</html>
