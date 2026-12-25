@@ -260,11 +260,109 @@ footer .fin{margin-top:24px;padding-top:18px;border-top:1px solid var(--line-s);
 #lb .ct{position:absolute;bottom:15px;left:0;right:0;text-align:center;
   font-size:9px;letter-spacing:3px;color:var(--mute)}
 
+.dnav{display:none}
+
+/* ═════ MÁY TÍNH BẢNG ═════ */
 @media(min-width:700px){
-  .grid{grid-template-columns:repeat(3,1fr)}
+  .grid{grid-template-columns:repeat(3,1fr);max-width:880px;gap:26px;padding:30px 28px 0}
   .acts{flex-direction:row;justify-content:center}
-  #shb{max-width:560px;margin:0 auto}
+  .yn{max-width:880px}
+  .pages{max-width:920px}
   figure{margin:20px 0}
+  #shb{max-width:580px;margin:0 auto}
+}
+
+/* ═════ MÁY TÍNH ═════ */
+@media(min-width:960px){
+  body{padding-bottom:0}
+  .bar{display:none}
+
+  /* header ngang: tên trái — menu phải */
+  header{padding:15px 40px;gap:26px}
+  header #mnb{display:none}
+  header .hc{flex:none;text-align:left}
+  header .bd{font-size:18px;letter-spacing:7px;padding:0;width:auto}
+  .tagrow{margin:6px 0 0;max-width:none;justify-content:flex-start;gap:0}
+  .tagrow i{display:none}
+  .tagrow span{font-size:7.2px;letter-spacing:3.4px}
+  .dnav{display:flex;align-items:center;gap:26px;margin-left:auto}
+  .dnav a{text-decoration:none;color:var(--ink);font-size:9.4px;letter-spacing:2.4px;
+    font-weight:600;white-space:nowrap;opacity:.84;transition:.2s}
+  .dnav a:hover{opacity:1}
+  .dnav .dtel{display:flex;align-items:center;gap:7px;font-size:12.5px;letter-spacing:1px;opacity:1}
+  .dnav .dtel svg{width:14px;height:14px;fill:var(--gold)}
+  .dnav .dcta{padding:12px 20px;font-size:9.4px;letter-spacing:2px;opacity:1}
+  .drop{position:absolute;left:0;right:0;top:100%}
+
+  /* hero 2 cột: chữ trái — ảnh phải */
+  .hero{display:grid;grid-template-columns:1.02fr 1fr;align-items:center;gap:40px;
+    max-width:1180px;margin:0 auto;padding:46px 40px 10px;text-align:left}
+  .htxt{min-width:0}
+  .hero h1{font-size:clamp(50px,4.6vw,70px)}
+  .hero h1 span{white-space:nowrap}
+  .hrule{margin:22px 0 0}
+  .hero .sub{margin-top:16px;font-size:9.6px;letter-spacing:3.6px}
+  .acts{margin-top:32px;justify-content:flex-start;gap:14px}
+  .acts .bgold,.acts .bghost{width:auto;max-width:none;padding:17px 30px;font-size:11px}
+  .heroimg{margin:0;max-width:560px;justify-self:center;
+    -webkit-mask-image:radial-gradient(ellipse 56% 54% at 50% 50%,#000 60%,transparent 100%);
+    mask-image:radial-gradient(ellipse 56% 54% at 50% 50%,#000 60%,transparent 100%)}
+
+  /* dải tin cậy */
+  .trust{max-width:1000px;margin:10px auto 0}
+  .trust div{padding:24px 6px}
+  .trust b{font-size:17px} .trust b.big{font-size:27px}
+  .trust span{font-size:11.5px;margin-top:5px}
+  .trust div+div::before{height:40px}
+
+  /* tiêu đề mục */
+  .sec{padding:76px 24px 0;scroll-margin-top:92px}
+  .sec h2{font-size:34px;letter-spacing:5px}
+  .sec .note{font-size:9.6px;letter-spacing:3px;margin-top:16px}
+
+  /* lọc + lưới sản phẩm */
+  .fil{max-width:none;gap:12px;padding:28px 0 0}
+  .fil button{font-size:10px;letter-spacing:1.4px;padding:12px 20px}
+  .grid{grid-template-columns:repeat(3,1fr);max-width:1000px;gap:38px 34px;padding:34px 40px 0}
+  .card:hover .ph img{transform:scale(1.045)}
+  .card .ph img{transition:transform .5s ease}
+  .card h3{font-size:22px;letter-spacing:1.6px}
+  .card .tg{font-size:9px;letter-spacing:.9px;margin-top:9px}
+  .card .pr{font-size:19px;margin-top:12px}
+  .card .bt{font-size:8.6px;letter-spacing:2px;padding:12px 4px;margin-top:15px}
+  .card:hover .bt{border-color:var(--gold);color:var(--gold-hi)}
+
+  /* ý nghĩa 2 cột */
+  .yn{max-width:1000px;padding:20px 40px 0;display:grid;grid-template-columns:1fr 1fr;
+    column-gap:44px}
+  .yn .r{padding:22px 0}
+  .yn .r:nth-last-child(2){border-bottom:0}
+  .yn .tt{font-size:10.4px}
+  .yn .dd{font-size:13px}
+
+  /* CTA + catalog */
+  .bigcta{margin-top:64px}
+  .bigcta a{width:auto;padding:20px 52px;font-size:12.5px}
+  .bigcta .sub{font-size:9.6px;margin-top:18px}
+  .togg button{font-size:9.6px;padding:16px 32px}
+  .pages{max-width:1180px;padding:0 40px;display:grid;grid-template-columns:1fr 1fr;gap:26px}
+  .pages.on{display:grid}
+  figure{margin:0}
+
+  /* chân trang */
+  footer{max-width:1000px;margin-top:80px;padding-top:46px}
+  footer .fb{font-size:27px}
+  .fl{font-size:14px;margin-top:19px}
+  footer .fin{font-size:10.4px}
+
+  /* bảng chi tiết: hộp thoại giữa màn hình */
+  #sh{display:none;align-items:center;justify-content:center;padding:28px}
+  #sh.on{display:flex}
+  #shb{position:relative;max-width:620px;max-height:88vh;border:1px solid var(--line);
+    border-radius:3px;transform:translateY(22px);opacity:0;transition:.3s}
+  #sh.on #shb{transform:none;opacity:1}
+  #shb .im{height:280px}
+  #shb h3{font-size:30px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}
   .card,figure{opacity:1;transform:none;transition:none}}
@@ -280,6 +378,15 @@ footer .fin{margin-top:24px;padding-top:18px;border-top:1px solid var(--line-s);
     <button class="bd ser" id="totop" type="button" aria-label="Lên đầu trang">DNA SUCCESS</button>
     <div class="tagrow"><i></i><span>QUÀ TẾT DOANH NGHIỆP 2027</span><i></i></div>
   </div>
+  <nav class="dnav">
+    <a href="#bst">BỘ SƯU TẬP</a>
+    <a href="#ynghia">Ý NGHĨA QUÀ</a>
+    <a href="#catalog">CATALOG</a>
+    <a class="dtel" href="tel:0967057863">
+      <svg viewBox="0 0 24 24"><path d="M6.6 10.8c1.4 2.8 3.8 5.2 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.2.4 2.4.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.4 0 .7-.2 1l-2.3 2.2z"/></svg>0967.057.863</a>
+    <a class="bgold dcta" href="https://zalo.me/0967057863" target="_blank" rel="noopener">NHẬN BÁO GIÁ
+      <svg class="ar" viewBox="0 0 16 10"><path d="M0 5h13M9 1l4 4-4 4"/></svg></a>
+  </nav>
   <button class="ic" id="srb" type="button" aria-label="Tìm set quà">
     <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M16.2 16.2L21 21"/></svg></button>
 </header>
@@ -294,6 +401,7 @@ footer .fin{margin-top:24px;padding-top:18px;border-top:1px solid var(--line-s);
   <input id="q" type="search" autocomplete="off" placeholder="TÌM TÊN SET QUÀ..."></div></div>
 
 <section class="hero">
+  <div class="htxt">
   <h1 class="ser"><span>QUÀ TẾT</span><span>THỊNH VƯỢNG</span></h1>
   <div class="hrule"></div>
   <div class="sub">GỬI TRỌN TRI ÂN &nbsp;—&nbsp; KẾT NỐI THỊNH VƯỢNG</div>
@@ -302,6 +410,7 @@ footer .fin{margin-top:24px;padding-top:18px;border-top:1px solid var(--line-s);
       <svg class="ar" viewBox="0 0 16 10"><path d="M0 5h13M9 1l4 4-4 4"/></svg></a>
     <a class="bghost" href="#bst">XEM BỘ SƯU TẬP
       <svg class="ar" viewBox="0 0 16 10"><path d="M0 5h13M9 1l4 4-4 4"/></svg></a>
+  </div>
   </div>
   <img class="heroimg" id="hi" width="880" height="1082" alt="Hộp quà Tết cao cấp DNA SUCCESS">
 </section>
