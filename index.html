@@ -34,29 +34,47 @@ body::before{content:'';position:fixed;inset:0;z-index:-1;
 #bar{position:fixed;top:0;left:0;height:1.5px;width:0;z-index:70;background:var(--gold)}
 
 /* ─── header ─── */
-header{position:sticky;top:0;z-index:60;text-align:center;
-  padding:calc(13px + env(safe-area-inset-top)) 16px 12px;
+header{position:sticky;top:0;z-index:60;display:flex;align-items:center;
+  padding:calc(11px + env(safe-area-inset-top)) 8px 11px;
   background:rgba(59,0,7,.93);
   backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
   border-bottom:1px solid var(--line-s)}
+header .hc{flex:1;text-align:center;min-width:0}
+header .ic{width:36px;height:36px;flex:none;cursor:pointer;background:none;border:0;
+  display:flex;align-items:center;justify-content:center}
+header .ic svg{width:19px;height:19px;stroke:var(--ink);stroke-width:1.4;fill:none;
+  stroke-linecap:round;stroke-linejoin:round}
 header .bd{display:block;width:100%;font-family:'Cormorant',Georgia,serif;
-  font-size:20px;font-weight:500;letter-spacing:9px;line-height:1;color:var(--ink);
-  cursor:pointer;background:none;border:0;padding:0 0 0 9px}
-.tagrow{display:flex;align-items:center;justify-content:center;gap:12px;margin:8px auto 0;max-width:300px}
+  font-size:15.5px;font-weight:500;letter-spacing:6px;line-height:1;color:var(--ink);
+  cursor:pointer;background:none;border:0;padding:0 0 0 6px;white-space:nowrap}
+.tagrow{display:flex;align-items:center;justify-content:center;gap:9px;margin:7px auto 0;max-width:258px}
 .tagrow i{flex:1;height:1px;background:var(--line)}
-.tagrow span{font-size:7.6px;letter-spacing:3.6px;color:var(--mute);font-weight:500;white-space:nowrap}
+.tagrow span{font-size:7px;letter-spacing:3px;color:var(--mute);font-weight:500;white-space:nowrap}
+.drop{overflow:hidden;max-height:0;transition:max-height .3s ease;
+  background:rgba(48,0,6,.98);border-bottom:1px solid var(--line-s)}
+.drop.on{max-height:380px}
+#menu a{display:flex;width:100%;align-items:center;justify-content:center;gap:9px;
+  text-decoration:none;font-family:'BVP',sans-serif;font-size:9px;letter-spacing:2.6px;font-weight:600;
+  color:var(--ink);padding:15px 10px;border-bottom:1px solid var(--line-s)}
+#menu a:last-child{border-bottom:0}
+#menu svg{width:13px;height:13px;fill:var(--gold);flex:none}
+#srwrap{padding:13px 18px}
+#q{width:100%;font-family:'BVP',sans-serif;font-size:11px;letter-spacing:1.6px;color:var(--ink);
+  background:transparent;border:0;border-bottom:1px solid var(--line);padding:10px 2px;outline:none}
+#q::placeholder{color:var(--mute);letter-spacing:2.4px;font-size:9px}
 
 /* ─── hero ─── */
-.hero{text-align:center;padding:44px 0 0}
+.hero{text-align:center;padding:36px 0 0}
 .hero h1{font-weight:300;line-height:1.02;letter-spacing:1.5px;color:var(--ink);
   font-size:clamp(40px,12.4vw,66px)}
 .hero h1 span{display:block;white-space:nowrap}
-.hero .sub{margin-top:19px;font-size:8.6px;letter-spacing:4.1px;color:var(--mute);
-  font-weight:500;line-height:1.9}
-.acts{margin-top:28px;display:flex;flex-direction:column;align-items:center;gap:13px}
+.hrule{width:62px;height:1px;background:rgba(251,244,230,.45);margin:16px auto 0}
+.hero .sub{margin-top:14px;font-size:8px;letter-spacing:3px;color:var(--ink);
+  font-weight:500;line-height:1.9;opacity:.88}
+.acts{margin-top:24px;display:flex;flex-direction:column;align-items:center;gap:11px}
 .bgold,.bghost{display:inline-flex;align-items:center;justify-content:center;gap:11px;
   text-decoration:none;font-family:'BVP',sans-serif;font-size:10.5px;letter-spacing:2.6px;
-  font-weight:600;padding:16px 26px;cursor:pointer;transition:.25s;white-space:nowrap}
+  font-weight:600;padding:16px 26px;cursor:pointer;transition:.25s;white-space:nowrap;border-radius:3px}
 .bgold{color:#43000a;border:1px solid var(--gold-hi);
   background:linear-gradient(177deg,#fdf6d2 0%,#f5dfa4 48%,#dcb268 100%)}
 .bgold svg{stroke:#43000a}
@@ -65,56 +83,57 @@ header .bd{display:block;width:100%;font-family:'Cormorant',Georgia,serif;
 .bgold:active,.bghost:active{transform:translateY(1px)}
 .ar{width:14px;height:9px;stroke-width:1.5;fill:none;stroke-linecap:round;stroke-linejoin:round;flex:none}
 .ar.dn{transform:rotate(90deg)} .ar.up{transform:rotate(-90deg)}
-.heroimg{display:block;width:100%;height:auto;max-width:430px;margin:10px auto 0}
+.acts .bgold{width:calc(100% - 40px);max-width:300px}
+.acts .bghost{width:calc(100% - 92px);max-width:232px}
+.heroimg{display:block;width:100%;height:auto;margin:10px 0 0}
 
 /* ─── dai tin cay ─── */
-.trust{display:grid;grid-template-columns:repeat(3,1fr);margin-top:30px;
-  border-top:1px solid var(--line-s);border-bottom:1px solid var(--line-s)}
-.trust div{text-align:center;padding:20px 5px}
-.trust div+div{border-left:1px solid var(--line-s)}
-.trust b{display:block;font-family:'Cormorant',Georgia,serif;font-size:21px;
-  font-weight:500;color:var(--ink);letter-spacing:.6px;line-height:1}
-.trust span{display:block;margin-top:7px;font-size:7.4px;letter-spacing:1.9px;white-space:nowrap;
-  color:var(--mute);font-weight:500;line-height:1.7}
+.trust{display:grid;grid-template-columns:repeat(3,1fr);margin:0 14px;
+  border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.trust div{text-align:center;padding:17px 2px;position:relative}
+.trust div+div::before{content:'';position:absolute;left:0;top:50%;transform:translateY(-50%);
+  width:1px;height:30px;background:var(--line)}
+.trust b{display:block;font-size:14px;font-weight:600;color:var(--ink);
+  letter-spacing:.8px;line-height:1.25;white-space:nowrap}
+.trust b.big{font-size:21px;letter-spacing:0}
+.trust span{display:block;margin-top:3px;font-size:10px;letter-spacing:.4px;
+  color:var(--ink);opacity:.86;font-weight:500;white-space:nowrap;line-height:1.3}
 
 /* ─── tieu de muc ─── */
 .sec{text-align:center;padding:58px 22px 0;scroll-margin-top:76px}
-.sec h2{font-weight:400;color:var(--ink);font-size:clamp(19px,5.35vw,27px);letter-spacing:3px}
-.sec.lg h2{font-size:clamp(18px,5vw,25px);letter-spacing:2.6px}
+.sec h2{font-weight:400;color:var(--ink);font-size:clamp(17px,4.8vw,26px);letter-spacing:2px;white-space:nowrap}
+
 .sec .note{font-size:8.4px;letter-spacing:2.7px;color:var(--mute);margin-top:14px;line-height:1.9}
 
 /* ─── loc ngan sach ─── */
-.fil{display:grid;grid-template-columns:1fr 1fr;gap:8px;max-width:330px;margin:0 auto;padding:24px 0 0}
-.fil button{font-family:'BVP',sans-serif;cursor:pointer;font-size:8.4px;letter-spacing:2px;
-  font-weight:600;padding:11px 6px;color:var(--mute);
-  border:1px solid var(--line-s);background:transparent;transition:.22s;white-space:nowrap}
+.fil{display:flex;gap:7px;justify-content:center;max-width:344px;margin:0 auto;padding:22px 0 0}
+.fil button{font-family:'BVP',sans-serif;cursor:pointer;font-size:8.6px;letter-spacing:1.1px;
+  font-weight:600;padding:10px 11px;color:var(--ink);border-radius:999px;
+  border:1px solid var(--line);background:transparent;transition:.22s;white-space:nowrap}
 .fil button.on{color:#43000a;border-color:var(--gold-hi);
   background:linear-gradient(177deg,#fdf6d2,#f0d79a 60%,#dcb268)}
 
 /* ─── luoi san pham ─── */
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px 11px;
-  max-width:620px;margin:0 auto;padding:22px 22px 0}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px 26px;
+  max-width:620px;margin:0 auto;padding:24px 32px 0}
 .card{display:flex;flex-direction:column;cursor:pointer;background:transparent;
   opacity:0;transform:translateY(16px);
   transition:opacity .6s ease,transform .6s ease}
 .card.in{opacity:1;transform:none}
-.card .ph{background:#3b0007;aspect-ratio:1010/1483;overflow:hidden;
-  border:1px solid var(--line-s)}
+.card .ph{background:#3b0007;aspect-ratio:1010/1483;overflow:hidden}
 .card .ph img{width:100%;height:100%;object-fit:cover;display:block}
 .card .bd2{padding:14px 2px 4px;text-align:center;display:flex;flex-direction:column;flex:1}
-.card h3{font-family:'Cormorant',Georgia,serif;font-weight:500;font-size:17px;
-  letter-spacing:1.5px;line-height:1.22;color:var(--ink);min-height:2.44em;
+.card h3{font-family:'Cormorant',Georgia,serif;font-weight:600;font-size:17px;
+  letter-spacing:1.2px;line-height:1.22;color:var(--ink);min-height:2.44em;
   display:flex;align-items:center;justify-content:center}
-.card .tg{font-size:9.4px;line-height:1.6;font-style:italic;color:var(--body);
-  opacity:.8;margin-top:7px;flex:1}
-.card .pr{margin-top:11px;font-size:14px;font-weight:500;color:var(--ink);
+.card .tg{font-size:7.6px;line-height:1.65;letter-spacing:.7px;font-weight:500;
+  color:var(--ink);opacity:.78;margin-top:6px;flex:1;text-transform:uppercase}
+.card .pr{margin-top:9px;font-size:15px;font-weight:500;color:var(--ink);
   font-family:'Cormorant',Georgia,serif;letter-spacing:.5px}
-.card .pr small{display:block;font-family:'BVP',sans-serif;font-size:7.4px;font-weight:500;
-  letter-spacing:2.2px;color:var(--mute);margin-bottom:4px}
-.card .bt{margin-top:12px;font-size:7.8px;letter-spacing:2.2px;font-weight:600;
-  color:var(--mute);padding-bottom:7px;border-bottom:1px solid var(--line-s);
-  display:inline-flex;align-items:center;justify-content:center;gap:7px}
-.card .bt svg{stroke:var(--mute);width:12px;height:8px;stroke-width:1.5;fill:none}
+.card .bt{margin-top:11px;font-size:7.6px;letter-spacing:1.8px;font-weight:600;
+  color:var(--ink);padding:9px 4px;border:1px solid var(--line);border-radius:2px;
+  display:flex;align-items:center;justify-content:center;gap:7px}
+.card .bt svg{stroke:var(--ink);width:12px;height:8px;stroke-width:1.5;fill:none}
 
 /* ─── y nghia ─── */
 .yn{max-width:620px;margin:0 auto;padding:16px 22px 0}
@@ -167,15 +186,13 @@ footer .fin{margin-top:24px;padding-top:18px;border-top:1px solid var(--line-s);
   background:rgba(50,0,6,.93);
   backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
   border-top:1px solid var(--line-s)}
-.bar a{flex:1;display:flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;
-  font-size:11px;letter-spacing:2.1px;font-weight:600;padding:14px 6px;transition:.25s}
-.bar svg{width:14px;height:14px;flex:none}
-.bar .p{color:#43000a;border:1px solid var(--gold-hi);
-  background:linear-gradient(177deg,#fdf6d2,#f0d79a 55%,#dcb268)}
-.bar .p svg{fill:#43000a}
-.bar .s{color:var(--ink);border:1px solid var(--line);background:transparent}
-.bar .s svg{fill:var(--ink)}
-.bar a:active{transform:translateY(1px)}
+.bar a{flex:1;display:flex;align-items:center;justify-content:center;gap:9px;text-decoration:none;
+  font-size:11.5px;letter-spacing:1.4px;font-weight:600;padding:12px 4px;color:var(--ink)}
+.bar svg{width:16px;height:16px;flex:none;fill:var(--ink)}
+.bar svg.zl{width:27px;height:18px;fill:none;stroke:var(--ink);stroke-width:1.5}
+.bar svg.zl text{fill:var(--ink);stroke:none}
+.bar i{width:1px;align-self:center;height:26px;background:var(--line);flex:none}
+.bar a:active{opacity:.65}
 
 /* ─── chi tiet set qua ─── */
 #sh{position:fixed;inset:0;z-index:90;display:none;background:rgba(20,0,3,.8)}
@@ -257,12 +274,28 @@ footer .fin{margin-top:24px;padding-top:18px;border-top:1px solid var(--line-s);
 <div id="bar"></div>
 
 <header>
-  <button class="bd ser" id="totop" type="button" aria-label="Lên đầu trang">DNA SUCCESS</button>
-  <div class="tagrow"><i></i><span>QUÀ TẾT DOANH NGHIỆP 2027</span><i></i></div>
+  <button class="ic" id="mnb" type="button" aria-label="Danh mục">
+    <svg viewBox="0 0 24 24"><path d="M3 6.5h18M3 12h18M3 17.5h18"/></svg></button>
+  <div class="hc">
+    <button class="bd ser" id="totop" type="button" aria-label="Lên đầu trang">DNA SUCCESS</button>
+    <div class="tagrow"><i></i><span>QUÀ TẾT DOANH NGHIỆP 2027</span><i></i></div>
+  </div>
+  <button class="ic" id="srb" type="button" aria-label="Tìm set quà">
+    <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M16.2 16.2L21 21"/></svg></button>
 </header>
+<nav class="drop" id="menu">
+  <a href="#bst">BỘ SƯU TẬP QUÀ TẾT</a>
+  <a href="#ynghia">Ý NGHĨA TỪNG MÓN QUÀ</a>
+  <a href="#catalog">TRỌN BỘ CATALOG 47 TRANG</a>
+  <a href="tel:0967057863"><svg viewBox="0 0 24 24"><path d="M6.6 10.8c1.4 2.8 3.8 5.2 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.2.4 2.4.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.4 0 .7-.2 1l-2.3 2.2z"/></svg>GỌI 0967.057.863</a>
+  <a href="https://zalo.me/0967057863" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 3C6.9 3 3 6.5 3 10.8c0 2.4 1.3 4.6 3.3 6-.1.9-.5 2.2-1.3 3.2 1.7-.3 3.3-1.1 4.3-1.8.9.2 1.8.3 2.7.3 5.1 0 9-3.5 9-7.7S17.1 3 12 3z"/></svg>ZALO TƯ VẤN</a>
+</nav>
+<div class="drop" id="srwrapd"><div id="srwrap">
+  <input id="q" type="search" autocomplete="off" placeholder="TÌM TÊN SET QUÀ..."></div></div>
 
 <section class="hero">
   <h1 class="ser"><span>QUÀ TẾT</span><span>THỊNH VƯỢNG</span></h1>
+  <div class="hrule"></div>
   <div class="sub">GỬI TRỌN TRI ÂN &nbsp;—&nbsp; KẾT NỐI THỊNH VƯỢNG</div>
   <div class="acts">
     <a class="bgold" href="https://zalo.me/0967057863" target="_blank" rel="noopener">NHẬN BÁO GIÁ THEO SỐ LƯỢNG
@@ -270,18 +303,17 @@ footer .fin{margin-top:24px;padding-top:18px;border-top:1px solid var(--line-s);
     <a class="bghost" href="#bst">XEM BỘ SƯU TẬP
       <svg class="ar" viewBox="0 0 16 10"><path d="M0 5h13M9 1l4 4-4 4"/></svg></a>
   </div>
-  <img class="heroimg" id="hi" width="880" height="801" alt="Hộp quà Tết cao cấp DNA SUCCESS">
+  <img class="heroimg" id="hi" width="880" height="1082" alt="Hộp quà Tết cao cấp DNA SUCCESS">
 </section>
 
 <section class="trust">
-  <div><b>30+</b><span>MẪU QUÀ TẾT</span></div>
-  <div><b class="ser">In logo</b><span>DOANH NGHIỆP</span></div>
-  <div><b class="ser">Toàn quốc</b><span>GIAO TẬN NƠI</span></div>
+  <div><b class="big">500+</b><span>DOANH NGHIỆP</span></div>
+  <div><b>IN LOGO</b><span>MIỄN PHÍ</span></div>
+  <div><b>GIAO TRƯỚC</b><span>25 THÁNG CHẠP</span></div>
 </section>
 
 <div class="sec" id="bst">
-  <h2 class="ser">BỘ SƯU TẬP QUÀ TẾT</h2>
-  <div class="note">CHỌN QUÀ THEO NGÂN SÁCH<br>CHẠM ĐỂ XEM CHI TIẾT</div>
+  <h2 class="ser">CHỌN QUÀ THEO NGÂN SÁCH</h2>
 </div>
 
 <div class="fil" id="fil"></div>
@@ -324,11 +356,12 @@ footer .fin{margin-top:24px;padding-top:18px;border-top:1px solid var(--line-s);
 </footer>
 
 <nav class="bar">
-  <a class="p" href="tel:0967057863">
+  <a href="tel:0967057863">
     <svg viewBox="0 0 24 24"><path d="M6.6 10.8c1.4 2.8 3.8 5.2 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.2.4 2.4.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.4 0 .7-.2 1l-2.3 2.2z"/></svg>
     GỌI ĐẶT QUÀ</a>
-  <a class="s" href="https://zalo.me/0967057863" target="_blank" rel="noopener">
-    <svg viewBox="0 0 24 24"><path d="M12 3C6.9 3 3 6.5 3 10.8c0 2.4 1.3 4.6 3.3 6-.1.9-.5 2.2-1.3 3.2 1.7-.3 3.3-1.1 4.3-1.8.9.2 1.8.3 2.7.3 5.1 0 9-3.5 9-7.7S17.1 3 12 3z"/></svg>
+  <i></i>
+  <a href="https://zalo.me/0967057863" target="_blank" rel="noopener">
+    <svg class="zl" viewBox="0 0 36 24"><rect x="1" y="1" width="34" height="20" rx="7"/><path d="M8.6 20.4l-2.7 3.1v-3.5" stroke-linejoin="round"/><text x="18" y="15" text-anchor="middle" font-family="BVP,sans-serif" font-size="9.5" font-weight="600">Zalo</text></svg>
     ZALO TƯ VẤN</a>
 </nav>
 
@@ -375,11 +408,11 @@ setTimeout(revealAll, 2500);
 /* ───────── lọc theo ngân sách ───────── */
 const num = s => parseInt(s.replace(/\./g,''), 10);
 const BUDGET = [
-  {id:'all', label:'TẤT CẢ',            ok:()=>true},
-  {id:'a',   label:'DƯỚI 700K',         ok:v=>v < 700000},
-  {id:'b',   label:'700K – 1,2 TRIỆU',  ok:v=>v >= 700000 && v <= 1200000},
-  {id:'c',   label:'TRÊN 1,2 TRIỆU',    ok:v=>v > 1200000}
+  {id:'a', label:'DƯỚI 700K',        ok:v=>v < 700000},
+  {id:'b', label:'700K – 1,2 TRIỆU', ok:v=>v >= 700000 && v <= 1200000},
+  {id:'c', label:'TRÊN 1,2 TRIỆU',   ok:v=>v > 1200000}
 ];
+const ALL = {id:'all', ok:()=>true};
 const ICONS = {
   seed  :'<path d="M20.6 3.4c0 8.8-5.7 14.5-14 14.5 0-8.8 5.6-14.5 14-14.5zM3.4 20.6c2.7-3.1 5.4-5.4 8.6-7"/>',
   tea   :'<path d="M3.4 8.2h12.1v4.7a6.05 6.05 0 0 1-12.1 0zM15.5 9.4h2.6a2.4 2.4 0 0 1 0 4.8h-2.6M2.4 20.6h14.2M7 4.8c.9-.8.9-1.7 0-2.5M11 4.8c.9-.8.9-1.7 0-2.5"/>',
@@ -390,20 +423,23 @@ const ICONS = {
 };
 
 const filEl = document.getElementById('fil'), gridEl = document.getElementById('grid');
-BUDGET.forEach((t, k) => {
+let curFil = ALL, curQ = '';
+BUDGET.forEach(t => {
   const b = document.createElement('button');
   b.type = 'button'; b.textContent = t.label;
-  if (!k) b.classList.add('on');
   b.onclick = () => {
-    filEl.querySelectorAll('button').forEach(x => x.classList.toggle('on', x === b));
-    draw(t);
+    const off = b.classList.contains('on');          /* bấm lại = bỏ lọc */
+    filEl.querySelectorAll('button').forEach(x => x.classList.toggle('on', !off && x === b));
+    curFil = off ? ALL : t; draw();
   };
   filEl.appendChild(b);
 });
 
-function draw(t){
+const kdau = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/gi,'d').toLowerCase();
+function draw(){
   gridEl.innerHTML = '';
-  PRODUCTS.filter(p => t.ok(num(p.p1))).forEach(p => {
+  PRODUCTS.filter(p => curFil.ok(num(p.p1)) &&
+      (!curQ || kdau(p.name + ' ' + p.tag).includes(curQ))).forEach(p => {
     const c = document.createElement('article');
     c.className = 'card';
     c.innerHTML =
@@ -411,14 +447,28 @@ function draw(t){
         'width="1010" height="1483" alt="Set quà Tết '+p.name+'"></div>'+
       '<div class="bd2"><h3>'+p.name+'</h3>'+
         '<div class="tg">'+p.tag+'</div>'+
-        '<div class="pr"><small>CHỈ TỪ</small>'+p.p1+' đ</div>'+
+        '<div class="pr">'+p.p1+' đ</div>'+
         '<div class="bt">XEM CHI TIẾT'+AR+'</div></div>';
     c.onclick = () => openSheet(p);
     gridEl.appendChild(c);
   });
   askSweep();
 }
-draw(BUDGET[0]);
+draw();
+
+/* menu + ô tìm trên header */
+const menu = document.getElementById('menu'), srw = document.getElementById('srwrapd'),
+      q = document.getElementById('q');
+document.getElementById('mnb').onclick = () => {
+  srw.classList.remove('on'); menu.classList.toggle('on');
+};
+document.getElementById('srb').onclick = () => {
+  menu.classList.remove('on');
+  const on = srw.classList.toggle('on');
+  if (on) setTimeout(() => q.focus(), 120);
+};
+menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => menu.classList.remove('on')));
+q.oninput = () => { curQ = kdau(q.value.trim()); draw(); };
 
 /* ───────── ý nghĩa từng món ───────── */
 document.getElementById('yn').innerHTML = YNGHIA.map(o =>
