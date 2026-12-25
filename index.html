@@ -3,9 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#3a0104">
-<title>DNA SUCCESS — Catalog Quà Tết 2027</title>
-<meta name="description" content="Bộ sưu tập quà Tết doanh nghiệp cao cấp Đinh Mùi 2027 của DNA SUCCESS — hạt điều, trà, bánh, socola và rượu vang nhập khẩu.">
+<meta name="theme-color" content="#4a000a">
+<title>DNA SUCCESS — Quà Tết Doanh Nghiệp 2027</title>
+<meta name="description" content="Bộ sưu tập quà Tết doanh nghiệp cao cấp Đinh Mùi 2027 của DNA SUCCESS — hạt điều, trà, bánh, socola và rượu vang nhập khẩu. Nhận báo giá theo số lượng.">
 <link rel="preload" href="fonts/cormorant.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/bvp-500.woff2" as="font" type="font/woff2" crossorigin>
 <style>
@@ -15,353 +15,301 @@
 @font-face{font-family:'BVP';src:url('fonts/bvp-600.woff2') format('woff2');font-weight:600;font-display:swap}
 
 :root{
-  --bg:#3a0104; --bg2:#520609; --panel:#4a0206; --panel2:#5d0c11;
-  --gold:#d8b25f; --gold-hi:#f6d986; --gold-lo:#a8792b;
-  --cream:#fcebc1; --body:#e9d2a6;
+  --bg:#4a000a; --bg-dp:#3b0007; --bg-up:#55010d;
+  --ink:#fbf4e6; --body:#dcc3b9; --mute:rgba(251,244,230,.56);
+  --gold:#f3d89a; --gold-hi:#fdf3c6; --gold-lo:#d4a658;
+  --line:rgba(251,244,230,.17); --line-s:rgba(251,244,230,.1);
 }
 *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{font-family:'BVP',system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
   background:var(--bg);color:var(--body);overflow-x:hidden;
-  padding-bottom:calc(74px + env(safe-area-inset-bottom));
+  padding-bottom:calc(76px + env(safe-area-inset-bottom));
   -webkit-font-smoothing:antialiased}
 body::before{content:'';position:fixed;inset:0;z-index:-1;
-  background:radial-gradient(118% 62% at 50% 34%, #5c0a10 0%, #450307 46%, var(--bg) 100%)}
-
-.gt{background:linear-gradient(178deg,#fff7df 0%,#f8e3ad 24%,var(--gold-hi) 46%,#c99d4a 70%,#f9e8bd 100%);
-  -webkit-background-clip:text;background-clip:text;color:transparent}
+  background:linear-gradient(180deg,var(--bg-dp) 0%,var(--bg) 34%,var(--bg-up) 100%)}
 .ser{font-family:'Cormorant',Georgia,serif}
 
-/* ─── progress ─── */
-#bar{position:fixed;top:0;left:0;height:2px;width:0;z-index:70;
-  background:linear-gradient(90deg,var(--gold-lo),var(--gold-hi));box-shadow:0 0 9px rgba(246,217,134,.65)}
+/* ─── thanh tien do ─── */
+#bar{position:fixed;top:0;left:0;height:1.5px;width:0;z-index:70;background:var(--gold)}
 
 /* ─── header ─── */
 header{position:sticky;top:0;z-index:60;text-align:center;
-  padding:calc(12px + env(safe-area-inset-top)) 16px 11px;
-  background:linear-gradient(180deg,rgba(45,1,4,.97),rgba(45,1,4,.86));
-  backdrop-filter:blur(13px);-webkit-backdrop-filter:blur(13px);
-  border-bottom:1px solid rgba(216,178,95,.3)}
-header .bd{display:block;width:100%;font-family:'Cormorant',Georgia,serif;font-size:21px;font-weight:600;letter-spacing:8px;line-height:1;cursor:pointer;background:none;border:0;padding:0}
-.tagrow{display:flex;align-items:center;justify-content:center;gap:10px;margin:7px auto 0;max-width:290px}
-.tagrow i{flex:1;height:1px;background:linear-gradient(90deg,transparent,rgba(216,178,95,.75))}
-.tagrow i+i{background:linear-gradient(90deg,rgba(216,178,95,.75),transparent)}
-.tagrow span{font-size:8px;letter-spacing:3.4px;color:rgba(246,217,134,.86);font-weight:600;white-space:nowrap}
+  padding:calc(13px + env(safe-area-inset-top)) 16px 12px;
+  background:rgba(59,0,7,.93);
+  backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line-s)}
+header .bd{display:block;width:100%;font-family:'Cormorant',Georgia,serif;
+  font-size:20px;font-weight:500;letter-spacing:9px;line-height:1;color:var(--ink);
+  cursor:pointer;background:none;border:0;padding:0 0 0 9px}
+.tagrow{display:flex;align-items:center;justify-content:center;gap:12px;margin:8px auto 0;max-width:300px}
+.tagrow i{flex:1;height:1px;background:var(--line)}
+.tagrow span{font-size:7.6px;letter-spacing:3.6px;color:var(--mute);font-weight:500;white-space:nowrap}
 
 /* ─── hero ─── */
-.hero{padding:18px 15px 0}
-.hframe{position:relative;overflow:hidden;border:1px solid rgba(216,178,95,.72);
-  box-shadow:0 20px 48px rgba(0,0,0,.5);background:#420206 center/cover no-repeat;
-  min-height:430px;display:flex;align-items:center;background-position:84% 54%}
-.hframe::before{content:'';position:absolute;inset:7px;border:1px solid rgba(216,178,95,.46);
-  pointer-events:none;z-index:3}
-.hframe::after{content:'';position:absolute;inset:0;z-index:1;
-  background:linear-gradient(96deg,rgba(40,1,4,.97) 0%,rgba(40,1,4,.94) 46%,rgba(40,1,4,.62) 74%,rgba(40,1,4,.1) 100%)}
-.hin{position:relative;z-index:2;padding:28px 22px;max-width:332px}
-.kick{font-size:9.5px;letter-spacing:4.6px;font-weight:600;color:var(--gold-hi)}
-.hin h1{font-weight:600;line-height:1.04;margin-top:13px;letter-spacing:1.2px;
-  font-size:clamp(27px,8.3vw,44px)}
-.hin h1 span{display:block;white-space:nowrap}
-.dia{display:flex;align-items:center;gap:8px;width:118px;margin:15px 0}
-.dia i{flex:1;height:1px;background:rgba(216,178,95,.6)}
-.dia b{width:5px;height:5px;background:var(--gold);transform:rotate(45deg);flex:none}
-.hin p{font-size:12px;line-height:1.8;color:var(--cream);opacity:.94;white-space:nowrap}
-.cta-g{margin-top:21px;display:inline-flex;align-items:center;gap:11px;text-decoration:none;
-  font-size:10px;letter-spacing:3px;font-weight:600;color:var(--gold-hi);
-  padding:13px 20px;border:1px solid rgba(216,178,95,.72);
-  background:rgba(45,1,4,.4);transition:.3s}
-.cta-g svg{width:15px;height:9px;stroke:var(--gold-hi);stroke-width:1.3;fill:none}
-.cta-g:hover{background:rgba(216,178,95,.15);border-color:var(--gold-hi)}
-
-/* ─── trio ─── */
-.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;padding:15px 15px 0}
-.trio div{text-align:center;padding:17px 4px 14px;border:1px solid rgba(216,178,95,.42);
-  background:linear-gradient(180deg,rgba(216,178,95,.08),rgba(216,178,95,.015))}
-.trio svg{width:25px;height:25px;stroke:var(--gold-hi);stroke-width:1.25;fill:none;
-  stroke-linejoin:round;stroke-linecap:round}
-.trio span{display:block;margin-top:10px;font-size:9px;letter-spacing:1.9px;font-weight:600;
-  line-height:1.65;color:var(--gold-hi)}
-
-/* ─── section head ─── */
-.sec{text-align:center;margin:40px auto 4px;padding:0 18px}
-.sec h2{font-weight:600;font-size:clamp(23px,6.6vw,30px);letter-spacing:5px}
-.sec.lg h2{font-size:clamp(20px,5.55vw,27px);letter-spacing:3.2px}
-.orn{display:block;width:100%;max-width:300px;margin:12px auto 0;height:20px}
-.sec .note{font-size:9.5px;letter-spacing:2.6px;color:rgba(246,217,134,.68);margin-top:11px}
-
-/* ─── bộ lọc ─── */
-.fil{display:flex;gap:7px;justify-content:center;flex-wrap:wrap;padding:15px 14px 0}
-.fil button{font-family:'BVP',sans-serif;cursor:pointer;display:inline-flex;align-items:center;gap:6px;
-  font-size:8.5px;letter-spacing:2px;font-weight:600;padding:9px 14px;border-radius:999px;
-  color:rgba(246,217,134,.82);border:1px solid rgba(216,178,95,.45);
-  background:rgba(216,178,95,.05);transition:.25s}
-.fil svg{width:12px;height:12px;stroke:currentColor;stroke-width:1.5;fill:none;
-  stroke-linejoin:round;stroke-linecap:round;flex:none}
-.fil button.on{color:#3a0104;border-color:var(--gold-hi);
-  background:linear-gradient(178deg,#fdf3d4,#edd392 46%,#cda75a)}
-
-/* ─── lưới sản phẩm ─── */
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:11px;max-width:660px;margin:0 auto;padding:15px 15px 0}
-.card{display:flex;flex-direction:column;overflow:hidden;cursor:pointer;
-  border:1px solid rgba(216,178,95,.5);
-  background:linear-gradient(180deg,rgba(216,178,95,.075),rgba(216,178,95,.012));
-  box-shadow:0 10px 26px rgba(0,0,0,.42);
-  opacity:0;transform:translateY(18px);
-  transition:opacity .6s ease,transform .6s ease,border-color .25s}
-.card.in{opacity:1;transform:none}
-.card:active{border-color:var(--gold-hi)}
-.card .ph{background:#42030a;aspect-ratio:1010/1483;overflow:hidden}
-.card .ph img{width:100%;height:100%;object-fit:cover;display:block}
-.card .bd2{padding:12px 10px 13px;text-align:center;display:flex;flex-direction:column;flex:1}
-.card h3{font-family:'Cormorant',Georgia,serif;font-weight:600;font-size:17px;
-  letter-spacing:1.3px;line-height:1.22;min-height:2.44em;
-  display:flex;align-items:center;justify-content:center}
-.card .tg{font-size:9.5px;line-height:1.6;font-style:italic;color:var(--cream);
-  opacity:.86;margin-top:7px;flex:1}
-.card .pr{margin-top:10px;font-size:13.5px;font-weight:600;color:var(--gold-hi)}
-.card .pr small{display:block;font-size:8px;font-weight:400;letter-spacing:2px;
-  opacity:.7;margin-bottom:3px}
-.card .bt{margin-top:11px;font-size:8px;letter-spacing:2.1px;font-weight:600;
-  color:var(--gold-hi);padding:9px 4px;border:1px solid rgba(216,178,95,.6)}
-
-/* ─── ý nghĩa ─── */
-.yn{max-width:620px;margin:0 auto;padding:15px 18px 0}
-.yn .r{display:flex;gap:13px;align-items:flex-start;padding:15px 0;
-  border-bottom:1px solid rgba(216,178,95,.18)}
-.yn .r:last-child{border-bottom:0}
-.yn svg{width:22px;height:22px;flex:none;margin-top:2px;stroke:var(--gold-hi);
-  stroke-width:1.2;fill:none;stroke-linecap:round;stroke-linejoin:round}
-.yn .tt{font-size:10px;letter-spacing:2.1px;font-weight:600;color:var(--gold-hi);line-height:1.5}
-.yn .dd{font-size:11.5px;line-height:1.78;margin-top:6px}
-
-/* ─── CTA lớn ─── */
-.bigcta{max-width:560px;margin:28px auto 0;padding:0 18px}
-.bigcta a{display:flex;align-items:center;justify-content:center;gap:12px;text-decoration:none;
-  color:#3a0104;font-size:12.5px;letter-spacing:3.2px;font-weight:600;padding:18px 10px;
-  border:1px solid var(--gold-hi);background:linear-gradient(178deg,#fdf3d4,#edd392 46%,#cda75a);
-  box-shadow:0 13px 32px rgba(216,178,95,.2)}
-.bigcta a:active{transform:translateY(1px)}
-.bigcta svg{width:17px;height:11px;stroke:#3a0104;stroke-width:1.5;fill:none}
-.bigcta .sub{text-align:center;font-size:9.5px;letter-spacing:2.2px;line-height:1.9;
-  color:rgba(246,217,134,.66);margin-top:12px}
-
-/* ─── nút mở catalog ─── */
-.ar{width:13px;height:8px;stroke:currentColor;stroke-width:1.5;fill:none;
-  stroke-linecap:round;stroke-linejoin:round;vertical-align:middle;margin-left:8px}
+.hero{text-align:center;padding:44px 0 0}
+.hero h1{font-weight:300;line-height:1.02;letter-spacing:1.5px;color:var(--ink);
+  font-size:clamp(40px,12.4vw,66px)}
+.hero h1 span{display:block;white-space:nowrap}
+.hero .sub{margin-top:19px;font-size:8.6px;letter-spacing:4.1px;color:var(--mute);
+  font-weight:500;line-height:1.9}
+.acts{margin-top:28px;display:flex;flex-direction:column;align-items:center;gap:13px}
+.bgold,.bghost{display:inline-flex;align-items:center;justify-content:center;gap:11px;
+  text-decoration:none;font-family:'BVP',sans-serif;font-size:10.5px;letter-spacing:2.6px;
+  font-weight:600;padding:16px 26px;cursor:pointer;transition:.25s;white-space:nowrap}
+.bgold{color:#43000a;border:1px solid var(--gold-hi);
+  background:linear-gradient(177deg,#fdf6d2 0%,#f5dfa4 48%,#dcb268 100%)}
+.bgold svg{stroke:#43000a}
+.bghost{color:var(--ink);border:1px solid var(--line);background:transparent}
+.bghost svg{stroke:var(--ink)}
+.bgold:active,.bghost:active{transform:translateY(1px)}
+.ar{width:14px;height:9px;stroke-width:1.5;fill:none;stroke-linecap:round;stroke-linejoin:round;flex:none}
 .ar.dn{transform:rotate(90deg)} .ar.up{transform:rotate(-90deg)}
-.togg{text-align:center;margin-top:15px}
-.togg button{font-family:'BVP',sans-serif;cursor:pointer;font-size:9.5px;letter-spacing:2.6px;
-  font-weight:600;color:var(--gold-hi);padding:13px 22px;
-  border:1px solid rgba(216,178,95,.55);background:rgba(216,178,95,.07)}
+.heroimg{display:block;width:100%;height:auto;max-width:430px;margin:10px auto 0}
 
-/* ─── chi tiết set quà ─── */
-#sh{position:fixed;inset:0;z-index:90;display:none;background:rgba(16,0,2,.74)}
+/* ─── dai tin cay ─── */
+.trust{display:grid;grid-template-columns:repeat(3,1fr);margin-top:30px;
+  border-top:1px solid var(--line-s);border-bottom:1px solid var(--line-s)}
+.trust div{text-align:center;padding:20px 5px}
+.trust div+div{border-left:1px solid var(--line-s)}
+.trust b{display:block;font-family:'Cormorant',Georgia,serif;font-size:21px;
+  font-weight:500;color:var(--ink);letter-spacing:.6px;line-height:1}
+.trust span{display:block;margin-top:7px;font-size:7.4px;letter-spacing:1.9px;white-space:nowrap;
+  color:var(--mute);font-weight:500;line-height:1.7}
+
+/* ─── tieu de muc ─── */
+.sec{text-align:center;padding:58px 22px 0;scroll-margin-top:76px}
+.sec h2{font-weight:400;color:var(--ink);font-size:clamp(19px,5.35vw,27px);letter-spacing:3px}
+.sec.lg h2{font-size:clamp(18px,5vw,25px);letter-spacing:2.6px}
+.sec .note{font-size:8.4px;letter-spacing:2.7px;color:var(--mute);margin-top:14px;line-height:1.9}
+
+/* ─── loc ngan sach ─── */
+.fil{display:grid;grid-template-columns:1fr 1fr;gap:8px;max-width:330px;margin:0 auto;padding:24px 0 0}
+.fil button{font-family:'BVP',sans-serif;cursor:pointer;font-size:8.4px;letter-spacing:2px;
+  font-weight:600;padding:11px 6px;color:var(--mute);
+  border:1px solid var(--line-s);background:transparent;transition:.22s;white-space:nowrap}
+.fil button.on{color:#43000a;border-color:var(--gold-hi);
+  background:linear-gradient(177deg,#fdf6d2,#f0d79a 60%,#dcb268)}
+
+/* ─── luoi san pham ─── */
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px 11px;
+  max-width:620px;margin:0 auto;padding:22px 22px 0}
+.card{display:flex;flex-direction:column;cursor:pointer;background:transparent;
+  opacity:0;transform:translateY(16px);
+  transition:opacity .6s ease,transform .6s ease}
+.card.in{opacity:1;transform:none}
+.card .ph{background:#3b0007;aspect-ratio:1010/1483;overflow:hidden;
+  border:1px solid var(--line-s)}
+.card .ph img{width:100%;height:100%;object-fit:cover;display:block}
+.card .bd2{padding:14px 2px 4px;text-align:center;display:flex;flex-direction:column;flex:1}
+.card h3{font-family:'Cormorant',Georgia,serif;font-weight:500;font-size:17px;
+  letter-spacing:1.5px;line-height:1.22;color:var(--ink);min-height:2.44em;
+  display:flex;align-items:center;justify-content:center}
+.card .tg{font-size:9.4px;line-height:1.6;font-style:italic;color:var(--body);
+  opacity:.8;margin-top:7px;flex:1}
+.card .pr{margin-top:11px;font-size:14px;font-weight:500;color:var(--ink);
+  font-family:'Cormorant',Georgia,serif;letter-spacing:.5px}
+.card .pr small{display:block;font-family:'BVP',sans-serif;font-size:7.4px;font-weight:500;
+  letter-spacing:2.2px;color:var(--mute);margin-bottom:4px}
+.card .bt{margin-top:12px;font-size:7.8px;letter-spacing:2.2px;font-weight:600;
+  color:var(--mute);padding-bottom:7px;border-bottom:1px solid var(--line-s);
+  display:inline-flex;align-items:center;justify-content:center;gap:7px}
+.card .bt svg{stroke:var(--mute);width:12px;height:8px;stroke-width:1.5;fill:none}
+
+/* ─── y nghia ─── */
+.yn{max-width:620px;margin:0 auto;padding:16px 22px 0}
+.yn .r{display:flex;gap:15px;align-items:flex-start;padding:19px 0;border-bottom:1px solid var(--line-s)}
+.yn .r:last-child{border-bottom:0}
+.yn svg{width:21px;height:21px;flex:none;margin-top:3px;stroke:var(--gold);
+  stroke-width:1.1;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.yn .tt{font-size:9.4px;letter-spacing:2.2px;font-weight:600;color:var(--ink);line-height:1.6}
+.yn .dd{font-size:11.6px;line-height:1.82;margin-top:7px}
+
+/* ─── CTA lon ─── */
+.bigcta{max-width:560px;margin:46px auto 0;padding:0 22px;text-align:center}
+.bigcta a{width:100%;font-size:11.5px;letter-spacing:3.1px;padding:19px 10px}
+.bigcta .sub{font-size:8.4px;letter-spacing:2.3px;line-height:2;color:var(--mute);margin-top:14px}
+
+/* ─── nut mo catalog ─── */
+.togg{text-align:center;margin-top:20px}
+.togg button{font-family:'BVP',sans-serif;cursor:pointer;font-size:8.6px;letter-spacing:2.5px;
+  font-weight:600;color:var(--ink);padding:14px 24px;display:inline-flex;align-items:center;gap:9px;
+  border:1px solid var(--line);background:transparent}
+.togg svg{stroke:var(--ink)}
+
+/* ─── 47 trang ─── */
+.pages{display:none;max-width:660px;margin:0 auto;padding:0 18px}
+.pages.on{display:block}
+figure{position:relative;margin:14px 0;overflow:hidden;cursor:zoom-in;background:#3b0007;
+  border:1px solid var(--line-s);opacity:0;transform:translateY(16px);
+  transition:opacity .6s ease,transform .6s ease}
+figure.in{opacity:1;transform:none}
+figure img{display:block;width:100%;height:auto;background:#3b0007}
+figure .no{position:absolute;right:0;bottom:0;z-index:2;font-size:8px;letter-spacing:2.2px;
+  font-weight:600;color:var(--ink);padding:7px 11px;
+  background:linear-gradient(135deg,rgba(45,0,5,0),rgba(45,0,5,.82) 55%)}
+
+/* ─── footer ─── */
+footer{max-width:620px;margin:56px auto 0;padding:38px 22px 18px;text-align:center;
+  border-top:1px solid var(--line-s)}
+footer .fb{font-family:'Cormorant',Georgia,serif;font-size:23px;font-weight:500;
+  letter-spacing:9px;color:var(--ink);padding-left:9px}
+footer .ft{font-size:7.6px;letter-spacing:3.4px;color:var(--mute);margin-top:9px;font-weight:500}
+.fl{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:17px;
+  font-size:12.5px;color:var(--body);line-height:1.6}
+.fl svg{width:13px;height:13px;fill:var(--gold);flex:none}
+footer .fin{margin-top:24px;padding-top:18px;border-top:1px solid var(--line-s);
+  font-size:9.2px;line-height:1.95;color:rgba(220,195,185,.5)}
+
+/* ─── thanh CTA co dinh ─── */
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:65;display:flex;gap:9px;
+  padding:11px 16px calc(11px + env(safe-area-inset-bottom));
+  background:rgba(50,0,6,.93);
+  backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+  border-top:1px solid var(--line-s)}
+.bar a{flex:1;display:flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;
+  font-size:11px;letter-spacing:2.1px;font-weight:600;padding:14px 6px;transition:.25s}
+.bar svg{width:14px;height:14px;flex:none}
+.bar .p{color:#43000a;border:1px solid var(--gold-hi);
+  background:linear-gradient(177deg,#fdf6d2,#f0d79a 55%,#dcb268)}
+.bar .p svg{fill:#43000a}
+.bar .s{color:var(--ink);border:1px solid var(--line);background:transparent}
+.bar .s svg{fill:var(--ink)}
+.bar a:active{transform:translateY(1px)}
+
+/* ─── chi tiet set qua ─── */
+#sh{position:fixed;inset:0;z-index:90;display:none;background:rgba(20,0,3,.8)}
 #sh.on{display:block}
 #shb{position:absolute;left:0;right:0;bottom:0;max-height:93vh;overflow-y:auto;
-  -webkit-overflow-scrolling:touch;
-  background:linear-gradient(180deg,#4e0509,#380104 62%);
-  border-top:1px solid rgba(216,178,95,.6);
-  padding-bottom:calc(18px + env(safe-area-inset-bottom));
+  -webkit-overflow-scrolling:touch;background:var(--bg-up);
+  border-top:1px solid var(--line);
+  padding-bottom:calc(20px + env(safe-area-inset-bottom));
   transform:translateY(100%);transition:transform .34s cubic-bezier(.22,.8,.3,1)}
 #sh.on #shb{transform:none}
 #shb .hd{position:sticky;top:0;z-index:2;display:flex;align-items:center;justify-content:space-between;
-  padding:12px 15px;background:rgba(56,1,4,.96);
+  padding:13px 17px;background:rgba(60,0,8,.96);
   backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
-  border-bottom:1px solid rgba(216,178,95,.25)}
-#shb .hd b{font-size:8.5px;letter-spacing:2.6px;color:rgba(246,217,134,.72);font-weight:600}
-#shb .hd button{width:30px;height:30px;cursor:pointer;font-size:17px;color:var(--gold-hi);
-  background:rgba(216,178,95,.1);border:1px solid rgba(216,178,95,.4)}
-#shb .im{display:block;width:100%;height:36vh;object-fit:cover;object-position:center 48%}
-#shb .ct2{padding:18px 18px 0}
-#shb h3{font-family:'Cormorant',Georgia,serif;font-weight:600;font-size:25px;
-  letter-spacing:2.4px;line-height:1.2;text-align:center}
-#shb .yy{font-size:12.5px;line-height:1.88;margin-top:13px;color:var(--cream)}
-#shb .prs{display:flex;gap:9px;margin-top:17px}
-#shb .prs div{flex:1;text-align:center;padding:11px 4px;
-  border:1px solid rgba(216,178,95,.45);background:rgba(216,178,95,.06)}
-#shb .prs span{display:block;font-size:8px;letter-spacing:1.7px;color:rgba(246,217,134,.72)}
-#shb .prs b{display:block;margin-top:5px;font-size:15px;color:var(--gold-hi);font-weight:600}
-#shb h4{font-size:9.5px;letter-spacing:2.6px;color:var(--gold-hi);font-weight:600;margin-top:21px}
-#shb ul{list-style:none;margin-top:9px}
-#shb li{position:relative;padding:6px 0 6px 17px;font-size:12px;line-height:1.62}
-#shb li::before{content:'';position:absolute;left:1px;top:13px;width:4px;height:4px;
-  background:var(--gold);transform:rotate(45deg)}
-#shb .acts{display:flex;gap:9px;margin-top:21px}
-#shb .acts a{flex:1;display:flex;align-items:center;justify-content:center;gap:7px;
-  text-decoration:none;font-size:11px;letter-spacing:2px;font-weight:600;padding:14px 4px}
-#shb .acts svg{width:14px;height:14px;flex:none}
-#shb .acts .p{color:#3a0104;border:1px solid var(--gold-hi);
-  background:linear-gradient(178deg,#fdf3d4,#edd392 46%,#cda75a)}
-#shb .acts .p svg{fill:#3a0104}
-#shb .acts .s{color:var(--gold-hi);border:1px solid rgba(216,178,95,.55);background:rgba(216,178,95,.08)}
-#shb .acts .s svg{fill:var(--gold-hi)}
-#shb .pglink{display:block;margin-top:11px;text-align:center;cursor:pointer;width:100%;
-  font-family:'BVP',sans-serif;font-size:9px;letter-spacing:2.1px;font-weight:600;
-  color:rgba(246,217,134,.74);padding:12px 6px;
-  border:1px solid rgba(216,178,95,.3);background:transparent}
+  border-bottom:1px solid var(--line-s)}
+#shb .hd b{font-size:7.8px;letter-spacing:2.6px;color:var(--mute);font-weight:600}
+#shb .hd button{width:30px;height:30px;cursor:pointer;font-size:17px;color:var(--ink);
+  background:transparent;border:1px solid var(--line-s)}
+#shb .im{display:block;width:100%;height:34vh;object-fit:cover;object-position:center 48%}
+#shb .ct2{padding:22px 22px 0}
+#shb h3{font-family:'Cormorant',Georgia,serif;font-weight:500;font-size:26px;
+  letter-spacing:2.6px;line-height:1.2;text-align:center;color:var(--ink)}
+#shb .rule{width:54px;height:1px;background:var(--line);margin:16px auto 0}
+#shb .yy{font-size:12.4px;line-height:1.92;margin-top:17px;color:var(--body)}
+#shb .prs{display:flex;margin-top:22px;border-top:1px solid var(--line-s);border-bottom:1px solid var(--line-s)}
+#shb .prs div{flex:1;text-align:center;padding:15px 4px}
+#shb .prs div+div{border-left:1px solid var(--line-s)}
+#shb .prs span{display:block;font-size:7.4px;letter-spacing:1.9px;color:var(--mute);font-weight:500}
+#shb .prs b{display:block;margin-top:6px;font-family:'Cormorant',Georgia,serif;
+  font-size:19px;color:var(--ink);font-weight:500}
+#shb h4{font-size:8.6px;letter-spacing:2.5px;color:var(--mute);font-weight:600;margin-top:26px}
+#shb ul{list-style:none;margin-top:11px}
+#shb li{position:relative;padding:7px 0 7px 16px;font-size:12px;line-height:1.64}
+#shb li::before{content:'';position:absolute;left:1px;top:15px;width:3px;height:3px;
+  background:var(--gold);border-radius:50%}
+#shb .acts2{display:flex;gap:9px;margin-top:26px}
+#shb .acts2 a{flex:1;display:flex;align-items:center;justify-content:center;gap:8px;
+  text-decoration:none;font-size:10.5px;letter-spacing:2px;font-weight:600;padding:15px 4px}
+#shb .acts2 svg{width:14px;height:14px;flex:none}
+#shb .acts2 .p{color:#43000a;border:1px solid var(--gold-hi);
+  background:linear-gradient(177deg,#fdf6d2,#f0d79a 55%,#dcb268)}
+#shb .acts2 .p svg{fill:#43000a}
+#shb .acts2 .s{color:var(--ink);border:1px solid var(--line);background:transparent}
+#shb .acts2 .s svg{fill:var(--ink)}
+#shb .pglink{display:flex;align-items:center;justify-content:center;gap:8px;margin-top:12px;
+  width:100%;cursor:pointer;font-family:'BVP',sans-serif;font-size:8.4px;letter-spacing:2px;
+  font-weight:600;color:var(--mute);padding:13px 6px;
+  border:1px solid var(--line-s);background:transparent}
+#shb .pglink svg{stroke:var(--mute);width:12px;height:8px;stroke-width:1.5;fill:none}
 
-/* ─── pages ─── */
-.pages{display:none;max-width:660px;margin:0 auto;padding:0 15px}
-.pages.on{display:block}
-figure{position:relative;margin:17px 0;overflow:hidden;cursor:zoom-in;background:#42030a;
-  border:1px solid rgba(216,178,95,.52);box-shadow:0 13px 30px rgba(0,0,0,.46);
-  opacity:0;transform:translateY(20px);transition:opacity .65s ease,transform .65s ease}
-figure.in{opacity:1;transform:none}
-figure img{display:block;width:100%;height:auto;background:#42030a}
-figure .no{position:absolute;right:0;bottom:0;z-index:2;font-size:9px;letter-spacing:2.4px;
-  font-weight:600;color:var(--gold-hi);padding:6px 11px;
-  background:linear-gradient(135deg,rgba(45,1,4,0),rgba(45,1,4,.85) 55%)}
-
-/* ─── footer ─── */
-footer{max-width:620px;margin:40px auto 0;padding:0 20px 16px;text-align:center}
-footer .fb{font-size:26px;font-weight:600;letter-spacing:8px}
-footer .ft{font-size:8.5px;letter-spacing:3.6px;color:rgba(246,217,134,.72);margin-top:6px;font-weight:600}
-.fl{display:flex;align-items:center;justify-content:center;gap:9px;margin-top:13px;
-  font-size:12.5px;color:var(--cream);line-height:1.6}
-.fl svg{width:14px;height:14px;fill:var(--gold);flex:none}
-footer .fin{margin-top:19px;padding-top:15px;border-top:1px solid rgba(216,178,95,.22);
-  font-size:9.5px;line-height:1.85;color:rgba(233,210,166,.5)}
-
-/* ─── CTA bar ─── */
-.bar{position:fixed;left:0;right:0;bottom:0;z-index:65;display:flex;gap:9px;
-  padding:10px 14px calc(10px + env(safe-area-inset-bottom));
-  background:linear-gradient(180deg,rgba(45,1,4,.84),rgba(45,1,4,.98));
-  backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
-  border-top:1px solid rgba(216,178,95,.4)}
-.bar a{flex:1;display:flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;
-  font-size:11.5px;letter-spacing:2.2px;font-weight:600;padding:14px 6px;transition:.25s}
-.bar svg{width:15px;height:15px;flex:none}
-.bar .p{color:#3a0104;border:1px solid var(--gold-hi);
-  background:linear-gradient(178deg,#fdf3d4,#edd392 46%,#cda75a)}
-.bar .p svg{fill:#3a0104}
-.bar .s{color:var(--gold-hi);border:1px solid rgba(216,178,95,.6);background:rgba(216,178,95,.09)}
-.bar .s svg{fill:var(--gold-hi)}
-.bar a:active{transform:translateY(1px)}
-
-/* ─── lightbox ─── */
-#lb{position:fixed;inset:0;z-index:85;background:rgba(26,0,2,.97);display:none;
+/* ─── xem trang to ─── */
+#lb{position:fixed;inset:0;z-index:95;background:rgba(14,0,2,.97);display:none;
   align-items:center;justify-content:center;padding:52px 8px}
 #lb.on{display:flex}
-#lb img{max-width:100%;max-height:100%;object-fit:contain;box-shadow:0 0 0 1px rgba(216,178,95,.45)}
+#lb img{max-width:100%;max-height:100%;object-fit:contain;box-shadow:0 0 0 1px var(--line-s)}
 #lb.rot img{position:absolute;left:50%;top:50%;max-width:none;max-height:none;
   transform:translate(-50%,-50%) rotate(90deg)}
-#lb .x{position:absolute;top:12px;right:14px;width:40px;height:40px;cursor:pointer;font-size:22px;
-  background:rgba(216,178,95,.11);border:1px solid rgba(216,178,95,.45);color:var(--gold-hi)}
-#lb .rt{position:absolute;top:12px;right:62px;height:40px;padding:0 13px;cursor:pointer;
-  background:rgba(216,178,95,.11);border:1px solid rgba(216,178,95,.45);color:var(--gold-hi);
-  font-size:9.5px;letter-spacing:2px;font-weight:600;font-family:'BVP',sans-serif}
+#lb .x{position:absolute;top:12px;right:14px;width:40px;height:40px;cursor:pointer;font-size:21px;
+  background:transparent;border:1px solid var(--line);color:var(--ink)}
+#lb .rt{position:absolute;top:12px;right:62px;height:40px;padding:0 14px;cursor:pointer;
+  background:transparent;border:1px solid var(--line);color:var(--ink);
+  font-size:9px;letter-spacing:2px;font-weight:600;font-family:'BVP',sans-serif}
 #lb .nv{position:absolute;top:50%;transform:translateY(-50%);width:40px;height:60px;cursor:pointer;
-  background:rgba(45,1,4,.55);border:1px solid rgba(216,178,95,.36);color:var(--gold-hi);font-size:20px}
+  background:rgba(50,0,6,.6);border:1px solid var(--line-s);color:var(--ink);font-size:20px}
 #lb .pv{left:8px} #lb .nx{right:8px}
-#lb .ct{position:absolute;bottom:14px;left:0;right:0;text-align:center;
-  font-size:10px;letter-spacing:3.2px;color:var(--gold)}
-
+#lb .ct{position:absolute;bottom:15px;left:0;right:0;text-align:center;
+  font-size:9px;letter-spacing:3px;color:var(--mute)}
 
 @media(min-width:700px){
-  .hframe{min-height:470px}
-  .hin{max-width:430px;padding:40px 46px}
-  .hin p{font-size:14px}
-  figure{margin:22px 0}
   .grid{grid-template-columns:repeat(3,1fr)}
+  .acts{flex-direction:row;justify-content:center}
   #shb{max-width:560px;margin:0 auto}
+  figure{margin:20px 0}
 }
-@media(prefers-reduced-motion:reduce){.card{opacity:1;transform:none;transition:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}
-  figure{opacity:1;transform:none;transition:none}}
+  .card,figure{opacity:1;transform:none;transition:none}}
 </style>
 </head>
 <body>
 <div id="bar"></div>
 
 <header>
-  <button class="bd ser gt" id="totop" type="button" aria-label="Lên đầu trang">DNA SUCCESS</button>
-  <div class="tagrow"><i></i><span>QUÀ TẾT DOANH NGHIỆP CAO CẤP</span><i></i></div>
+  <button class="bd ser" id="totop" type="button" aria-label="Lên đầu trang">DNA SUCCESS</button>
+  <div class="tagrow"><i></i><span>QUÀ TẾT DOANH NGHIỆP 2027</span><i></i></div>
 </header>
 
 <section class="hero">
-  <div class="hframe" id="hf">
-    <div class="hin">
-      <div class="kick">ĐINH MÙI &nbsp;·&nbsp; XUÂN 2027</div>
-      <h1 class="ser gt"><span>QUÀ TẾT</span><span>THỊNH VƯỢNG</span></h1>
-      <div class="dia"><i></i><b></b><i></i></div>
-      <p>Bộ sưu tập quà Tết doanh nghiệp cao cấp.<br>Gửi trọn tri ân — Kết nối thịnh vượng.</p>
-      <a class="cta-g" href="#bst">KHÁM PHÁ BỘ SƯU TẬP
-        <svg viewBox="0 0 16 10"><path d="M0 5h14M10 1l4 4-4 4"/></svg></a>
-    </div>
+  <h1 class="ser"><span>QUÀ TẾT</span><span>THỊNH VƯỢNG</span></h1>
+  <div class="sub">GỬI TRỌN TRI ÂN &nbsp;—&nbsp; KẾT NỐI THỊNH VƯỢNG</div>
+  <div class="acts">
+    <a class="bgold" href="https://zalo.me/0967057863" target="_blank" rel="noopener">NHẬN BÁO GIÁ THEO SỐ LƯỢNG
+      <svg class="ar" viewBox="0 0 16 10"><path d="M0 5h13M9 1l4 4-4 4"/></svg></a>
+    <a class="bghost" href="#bst">XEM BỘ SƯU TẬP
+      <svg class="ar" viewBox="0 0 16 10"><path d="M0 5h13M9 1l4 4-4 4"/></svg></a>
   </div>
+  <img class="heroimg" id="hi" width="880" height="801" alt="Hộp quà Tết cao cấp DNA SUCCESS">
 </section>
 
-<section class="trio">
-  <div>
-    <svg viewBox="0 0 24 24"><path d="M3 8h18v3.5H3zM4.5 11.5h15V21h-15zM12 8v13M12 8s-3 .2-4.2-1S7.4 3.6 8.7 3.3 12 5.8 12 8zM12 8s3 .2 4.2-1 .4-3.4-.9-3.7S12 5.8 12 8z"/></svg>
-    <span>QUÀ TẶNG<br>ĐẲNG CẤP</span>
-  </div>
-  <div>
-    <svg viewBox="0 0 24 24"><path d="M2.5 7.5h19V20h-19zM8.5 7.5V4.3h7v3.2M2.5 13h19"/></svg>
-    <span>GIẢI PHÁP<br>DOANH NGHIỆP</span>
-  </div>
-  <div>
-    <svg viewBox="0 0 24 24"><path d="M1.6 5.5h11.6v10.3H1.6zM13.2 8.8h4.3l2.9 3.4v3.1h-7.2M6 19.5a1.9 1.9 0 1 0 0-3.8 1.9 1.9 0 0 0 0 3.8zM17.4 19.5a1.9 1.9 0 1 0 0-3.8 1.9 1.9 0 0 0 0 3.8z"/></svg>
-    <span>GIAO HÀNG<br>TOÀN QUỐC</span>
-  </div>
+<section class="trust">
+  <div><b>30+</b><span>MẪU QUÀ TẾT</span></div>
+  <div><b class="ser">In logo</b><span>DOANH NGHIỆP</span></div>
+  <div><b class="ser">Toàn quốc</b><span>GIAO TẬN NƠI</span></div>
 </section>
 
 <div class="sec" id="bst">
-  <h2 class="ser gt">BỘ SƯU TẬP QUÀ TẾT</h2>
-  <svg class="orn" viewBox="0 0 300 20" fill="none" aria-hidden="true">
-    <defs><linearGradient id="g1" x1="0" x2="1">
-      <stop offset="0" stop-color="#d8b25f" stop-opacity="0"/>
-      <stop offset=".5" stop-color="#f6d986"/>
-      <stop offset="1" stop-color="#d8b25f" stop-opacity="0"/></linearGradient></defs>
-    <line x1="6" y1="10" x2="118" y2="10" stroke="url(#g1)"/>
-    <line x1="182" y1="10" x2="294" y2="10" stroke="url(#g1)"/>
-    <g stroke="#e3c179" stroke-width=".9">
-      <path d="M124 10c4-4 8-4 10 0-2 4-6 4-10 0zM176 10c-4-4-8-4-10 0 2 4 6 4 10 0z"/>
-      <path d="M150 4.2c2.4 0 3.9 1.6 3.9 3.4s-1.5 3-3.9 3-3.9-1.2-3.9-3 1.5-3.4 3.9-3.4z"/>
-      <path d="M150 15.8c-2.4 0-3.9-1.6-3.9-3.4s1.5-3 3.9-3 3.9 1.2 3.9 3-1.5 3.4-3.9 3.4z"/>
-      <path d="M144.2 10c0-2.4 1.6-3.9 3.4-3.9s3 1.5 3 3.9-1.2 3.9-3 3.9-3.4-1.5-3.4-3.9z"/>
-      <path d="M155.8 10c0 2.4-1.6 3.9-3.4 3.9s-3-1.5-3-3.9 1.2-3.9 3-3.9 3.4 1.5 3.4 3.9z"/>
-    </g>
-    <circle cx="150" cy="10" r="1.3" fill="#f6d986"/>
-  </svg>
-  <div class="note">9 SET TIÊU BIỂU · CHẠM ĐỂ XEM CHI TIẾT</div>
+  <h2 class="ser">BỘ SƯU TẬP QUÀ TẾT</h2>
+  <div class="note">CHỌN QUÀ THEO NGÂN SÁCH<br>CHẠM ĐỂ XEM CHI TIẾT</div>
 </div>
 
 <div class="fil" id="fil"></div>
 <main class="grid" id="grid"></main>
 
 <div class="sec lg" id="ynghia">
-  <h2 class="ser gt">Ý NGHĨA TỪNG MÓN QUÀ</h2>
-  <svg class="orn" viewBox="0 0 300 20" fill="none" aria-hidden="true">
-    <line x1="6" y1="10" x2="118" y2="10" stroke="url(#g1)"/>
-    <line x1="182" y1="10" x2="294" y2="10" stroke="url(#g1)"/>
-    <g stroke="#e3c179" stroke-width=".9" fill="none">
-      <path d="M124 10c4-4 8-4 10 0-2 4-6 4-10 0zM176 10c-4-4-8-4-10 0 2 4 6 4 10 0z"/>
-      <path d="M150 5.4c2 0 3.2 1.3 3.2 2.8s-1.2 2.5-3.2 2.5-3.2-1-3.2-2.5 1.2-2.8 3.2-2.8z"/>
-      <path d="M150 14.6c-2 0-3.2-1.3-3.2-2.8s1.2-2.5 3.2-2.5 3.2 1 3.2 2.5-1.2 2.8-3.2 2.8z"/>
-    </g>
-    <circle cx="150" cy="10" r="1.2" fill="#f6d986"/>
-  </svg>
+  <h2 class="ser">Ý NGHĨA TỪNG MÓN QUÀ</h2>
   <div class="note">MỖI MÓN TRONG HỘP ĐỀU MANG MỘT LỜI CHÚC</div>
 </div>
 <section class="yn" id="yn"></section>
 
 <div class="bigcta">
-  <a href="tel:0967057863">ĐẶT QUÀ NGAY
-    <svg viewBox="0 0 16 10"><path d="M0 5h14M10 1l4 4-4 4"/></svg></a>
-  <div class="sub">BÁO GIÁ THEO SỐ LƯỢNG · IN LOGO RIÊNG<br>GIAO TOÀN QUỐC TRƯỚC TẾT</div>
+  <a class="bgold" href="tel:0967057863">GỌI NHẬN BÁO GIÁ
+    <svg class="ar" viewBox="0 0 16 10"><path d="M0 5h13M9 1l4 4-4 4"/></svg></a>
+  <div class="sub">BÁO GIÁ THEO SỐ LƯỢNG · IN LOGO RIÊNG<br>GIAO TẬN NƠI TRƯỚC TẾT</div>
 </div>
 
 <div class="sec" id="catalog">
-  <h2 class="ser gt">TRỌN BỘ CATALOG</h2>
+  <h2 class="ser">TRỌN BỘ CATALOG</h2>
   <div class="note">47 TRANG · ĐẦY ĐỦ MỌI MẪU HỘP VÀ BÁO GIÁ</div>
-  <div class="togg"><button type="button" id="tg">XEM TRỌN BỘ 47 TRANG<svg class="ar dn" viewBox="0 0 16 10"><path d="M0 5h13M9 1l4 4-4 4"/></svg></button></div>
+  <div class="togg"><button type="button" id="tg">XEM TRỌN BỘ 47 TRANG
+    <svg class="ar dn" viewBox="0 0 16 10"><path d="M0 5h13M9 1l4 4-4 4"/></svg></button></div>
 </div>
 
 <main class="pages" id="pages"></main>
 
 <footer>
-  <div class="fb ser gt">DNA SUCCESS</div>
+  <div class="fb">DNA SUCCESS</div>
   <div class="ft">QUÀ TẾT DOANH NGHIỆP CAO CẤP</div>
   <div class="fl">
     <svg viewBox="0 0 24 24"><path d="M6.6 10.8c1.4 2.8 3.8 5.2 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.2.4 2.4.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.4 0 .7-.2 1l-2.3 2.2z"/></svg>
@@ -384,6 +332,8 @@ footer .fin{margin-top:19px;padding-top:15px;border-top:1px solid rgba(216,178,9
     ZALO TƯ VẤN</a>
 </nav>
 
+<div id="sh"><div id="shb"></div></div>
+
 <div id="lb">
   <button class="x" aria-label="Đóng">×</button>
   <button class="rt" id="rt" aria-label="Xoay trang">XOAY</button>
@@ -393,23 +343,21 @@ footer .fin{margin-top:19px;padding-top:15px;border-top:1px solid rgba(216,178,9
   <div class="ct" id="lbc"></div>
 </div>
 
-<div id="sh"><div id="shb"></div></div>
-
 <script src="products.js"></script>
 <script>
 const N = 47, pad = i => String(i).padStart(2,'0');
+const hd = i => 'pages/page_'+pad(i)+'.webp';
+const th = i => 'thumb/page_'+pad(i)+'.webp';
 const TEL = '0967057863', ZALO = 'https://zalo.me/0967057863';
 const SVG_TEL = '<svg viewBox="0 0 24 24"><path d="M6.6 10.8c1.4 2.8 3.8 5.2 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.2.4 2.4.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.4 0 .7-.2 1l-2.3 2.2z"/></svg>';
 const SVG_ZL  = '<svg viewBox="0 0 24 24"><path d="M12 3C6.9 3 3 6.5 3 10.8c0 2.4 1.3 4.6 3.3 6-.1.9-.5 2.2-1.3 3.2 1.7-.3 3.3-1.1 4.3-1.8.9.2 1.8.3 2.7.3 5.1 0 9-3.5 9-7.7S17.1 3 12 3z"/></svg>';
-const hd = i => 'pages/page_'+pad(i)+'.webp';
-const th = i => 'thumb/page_'+pad(i)+'.webp';
+const AR = '<svg class="ar" viewBox="0 0 16 10"><path d="M0 5h13M9 1l4 4-4 4"/></svg>';
 
 /* ảnh hero nạp sau, không chặn hiển thị chữ */
-(function(){ const f = document.getElementById('hf'), im = new Image();
-  im.onload = () => f.style.backgroundImage = "url('img/hero.webp')";
-  im.src = 'img/hero.webp'; })();
+(function(){ const el = document.getElementById('hi'), im = new Image();
+  im.onload = () => el.src = 'img/hero_m3.webp'; im.src = 'img/hero_m3.webp'; })();
 
-/* hiện dần khi cuộn tới — tự quét bằng rAF cho chắc, mọi máy đều chạy */
+/* hiện dần khi cuộn tới — quét trực tiếp, mọi máy đều chạy */
 function askSweep(){
   document.querySelectorAll('.card:not(.in), #pages figure:not(.in)').forEach(e => {
     if (e.getBoundingClientRect().top < innerHeight + 150) e.classList.add('in');
@@ -424,13 +372,14 @@ function revealAll(){
 }
 setTimeout(revealAll, 2500);
 
-/* ───────── bộ lọc + lưới sản phẩm ───────── */
-const FIC = {
-  all:'<path d="M3.2 3.2h7v7h-7zM13.8 3.2h7v7h-7zM3.2 13.8h7v7h-7zM13.8 13.8h7v7h-7z"/>',
-  tri:'<path d="M12 20.4S4.3 15.8 4.3 10.4A4.1 4.1 0 0 1 12 8.1a4.1 4.1 0 0 1 7.7 2.3c0 5.4-7.7 10-7.7 10z"/>',
-  dn :'<path d="M2.7 7.5h18.6V20H2.7zM8.7 7.5V4.4h6.6v3.1M2.7 13h18.6"/>',
-  vip:'<path d="M12 2.7l2.9 5.8 6.4.9-4.6 4.5 1.1 6.4-5.8-3-5.8 3 1.1-6.4L2.7 9.4l6.4-.9z"/>'
-};
+/* ───────── lọc theo ngân sách ───────── */
+const num = s => parseInt(s.replace(/\./g,''), 10);
+const BUDGET = [
+  {id:'all', label:'TẤT CẢ',            ok:()=>true},
+  {id:'a',   label:'DƯỚI 700K',         ok:v=>v < 700000},
+  {id:'b',   label:'700K – 1,2 TRIỆU',  ok:v=>v >= 700000 && v <= 1200000},
+  {id:'c',   label:'TRÊN 1,2 TRIỆU',    ok:v=>v > 1200000}
+];
 const ICONS = {
   seed  :'<path d="M20.6 3.4c0 8.8-5.7 14.5-14 14.5 0-8.8 5.6-14.5 14-14.5zM3.4 20.6c2.7-3.1 5.4-5.4 8.6-7"/>',
   tea   :'<path d="M3.4 8.2h12.1v4.7a6.05 6.05 0 0 1-12.1 0zM15.5 9.4h2.6a2.4 2.4 0 0 1 0 4.8h-2.6M2.4 20.6h14.2M7 4.8c.9-.8.9-1.7 0-2.5M11 4.8c.9-.8.9-1.7 0-2.5"/>',
@@ -441,36 +390,35 @@ const ICONS = {
 };
 
 const filEl = document.getElementById('fil'), gridEl = document.getElementById('grid');
-TIERS.forEach((t, k) => {
+BUDGET.forEach((t, k) => {
   const b = document.createElement('button');
-  b.type = 'button'; b.dataset.t = t.id;
-  b.innerHTML = '<svg viewBox="0 0 24 24">'+FIC[t.id]+'</svg>'+t.label;
+  b.type = 'button'; b.textContent = t.label;
   if (!k) b.classList.add('on');
   b.onclick = () => {
     filEl.querySelectorAll('button').forEach(x => x.classList.toggle('on', x === b));
-    draw(t.id);
+    draw(t);
   };
   filEl.appendChild(b);
 });
 
-function draw(tier){
+function draw(t){
   gridEl.innerHTML = '';
-  PRODUCTS.filter(p => tier === 'all' || p.tier === tier).forEach(p => {
+  PRODUCTS.filter(p => t.ok(num(p.p1))).forEach(p => {
     const c = document.createElement('article');
     c.className = 'card';
     c.innerHTML =
       '<div class="ph"><img loading="lazy" decoding="async" src="prod/'+p.slug+'.webp" '+
         'width="1010" height="1483" alt="Set quà Tết '+p.name+'"></div>'+
-      '<div class="bd2"><h3 class="gt">'+p.name+'</h3>'+
+      '<div class="bd2"><h3>'+p.name+'</h3>'+
         '<div class="tg">'+p.tag+'</div>'+
         '<div class="pr"><small>CHỈ TỪ</small>'+p.p1+' đ</div>'+
-        '<div class="bt">XEM CHI TIẾT<svg class="ar" viewBox="0 0 16 10"><path d="M0 5h13M9 1l4 4-4 4"/></svg></div></div>';
+        '<div class="bt">XEM CHI TIẾT'+AR+'</div></div>';
     c.onclick = () => openSheet(p);
     gridEl.appendChild(c);
   });
   askSweep();
 }
-draw('all');
+draw(BUDGET[0]);
 
 /* ───────── ý nghĩa từng món ───────── */
 document.getElementById('yn').innerHTML = YNGHIA.map(o =>
@@ -486,15 +434,14 @@ function openSheet(p){
     '<div class="hd"><b>DNA SUCCESS · QUÀ TẾT ĐINH MÙI 2027</b>'+
       '<button type="button" id="shx" aria-label="Đóng">×</button></div>'+
     '<img class="im" src="prod/'+p.slug+'.webp" alt="Set quà Tết '+p.name+'">'+
-    '<div class="ct2"><h3 class="gt">'+p.name+'</h3>'+
-      '<div class="dia" style="margin:14px auto"><i></i><b></b><i></i></div>'+
+    '<div class="ct2"><h3>'+p.name+'</h3><div class="rule"></div>'+
       '<div class="yy">'+p.y+'</div>'+
       '<div class="prs"><div><span>BẢN TIÊU CHUẨN</span><b>'+p.p1+' đ</b></div>'+
         '<div><span>BẢN NÂNG CẤP</span><b>'+p.p2+' đ</b></div></div>'+
       '<h4>BÊN TRONG HỘP QUÀ</h4><ul>'+p.menu.map(x => '<li>'+x+'</li>').join('')+'</ul>'+ plus +
-      '<div class="acts"><a class="p" href="tel:'+TEL+'">'+SVG_TEL+'GỌI ĐẶT NGAY</a>'+
+      '<div class="acts2"><a class="p" href="tel:'+TEL+'">'+SVG_TEL+'GỌI ĐẶT NGAY</a>'+
         '<a class="s" href="'+ZALO+'" target="_blank" rel="noopener">'+SVG_ZL+'ZALO TƯ VẤN</a></div>'+
-      '<button type="button" class="pglink" id="shp">XEM TRANG '+p.page+' TRONG CATALOG<svg class="ar" viewBox="0 0 16 10"><path d="M0 5h13M9 1l4 4-4 4"/></svg></button>'+
+      '<button type="button" class="pglink" id="shp">XEM TRANG '+p.page+' TRONG CATALOG'+AR+'</button>'+
     '</div>';
   shb.scrollTop = 0;
   sh.classList.add('on'); document.body.style.overflow = 'hidden';
@@ -529,16 +476,17 @@ function buildPages(){
 }
 tg.onclick = () => {
   const open = wrap.classList.toggle('on');
-  if (open) buildPages();
-  tg.innerHTML = open ? 'THU GỌN CATALOG<svg class="ar up" viewBox="0 0 16 10"><path d="M0 5h13M9 1l4 4-4 4"/></svg>' : 'XEM TRỌN BỘ 47 TRANG<svg class="ar dn" viewBox="0 0 16 10"><path d="M0 5h13M9 1l4 4-4 4"/></svg>';
-  if (open){ askSweep(); setTimeout(revealAll, 2500); }
+  if (open){ buildPages(); askSweep(); setTimeout(revealAll, 2500); }
+  tg.innerHTML = open
+    ? 'THU GỌN CATALOG<svg class="ar up" viewBox="0 0 16 10"><path d="M0 5h13M9 1l4 4-4 4"/></svg>'
+    : 'XEM TRỌN BỘ 47 TRANG<svg class="ar dn" viewBox="0 0 16 10"><path d="M0 5h13M9 1l4 4-4 4"/></svg>';
   if (!open) document.getElementById('catalog').scrollIntoView({block:'start'});
 };
 
+/* ───────── xem trang to ───────── */
 const lb = document.getElementById('lb'), lbi = document.getElementById('lbi'),
       lbc = document.getElementById('lbc');
 let cur = 1, rot = false;
-/* trang catalog nằm ngang: máy dọc thì xoay 90° cho chữ to gấp đôi */
 function fit(){
   if (rot){ lb.classList.add('rot');
     lbi.style.width = (innerHeight - 104) + 'px';
