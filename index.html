@@ -2,113 +2,357 @@
 <html lang="vi">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#140709">
 <title>DNA SUCCESS — Catalog Quà Tết 2027</title>
+<meta name="description" content="Bộ sưu tập quà Tết Đinh Mùi 2027 cao cấp của DNA SUCCESS — hạt điều, trà, bánh, socola và rượu vang nhập khẩu.">
+<link rel="preload" href="fonts/cormorant.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/bvp-400.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-  :root{
-    --red:#8c1515; --red-deep:#6e0f0f; --gold:#e3c05a; --gold-deep:#c79a3a;
-    --cream:#fbf3df; --ink:#3a0d0d;
-  }
-  *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
-  html{scroll-behavior:smooth}
-  body{font-family:"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;
-    background:
-      radial-gradient(130% 60% at 50% -10%, #a51d1d 0%, var(--red) 42%, var(--red-deep) 100%) fixed;
-    color:var(--cream);min-height:100vh;padding-bottom:84px}
-  /* Header */
-  header{position:sticky;top:0;z-index:30;
-    background:linear-gradient(180deg,#7a1010 0%,#6e0f0f 100%);
-    border-bottom:2px solid var(--gold-deep);
-    box-shadow:0 6px 18px rgba(0,0,0,.35);
-    padding:10px 16px;display:flex;align-items:center;justify-content:center;gap:10px}
-  .brand{font-weight:800;letter-spacing:3px;font-size:19px;
-    background:linear-gradient(180deg,#fff2c4,var(--gold) 55%,var(--gold-deep));
-    -webkit-background-clip:text;background-clip:text;color:transparent;
-    text-shadow:0 1px 0 rgba(0,0,0,.15)}
-  .brand small{display:block;text-align:center;letter-spacing:4px;font-size:9px;
-    font-weight:600;color:#f3dca0;-webkit-text-fill-color:#f3dca0;margin-top:2px}
-  /* Hero */
-  .hero{text-align:center;padding:26px 18px 10px}
-  .hero .kviet{font-size:13px;letter-spacing:6px;color:var(--gold);font-weight:700}
-  .hero h1{font-size:30px;margin:8px 0 4px;font-weight:800;color:#fff;
-    text-shadow:0 2px 10px rgba(0,0,0,.4)}
-  .hero h1 b{background:linear-gradient(180deg,#fff2c4,var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent}
-  .hero p{font-size:13px;color:#f1d9a6;max-width:520px;margin:6px auto 0;line-height:1.5}
-  .divider{display:flex;align-items:center;justify-content:center;gap:12px;margin:18px auto;max-width:520px}
-  .divider::before,.divider::after{content:"";height:1px;flex:1;
-    background:linear-gradient(90deg,transparent,var(--gold-deep),transparent)}
-  .divider span{color:var(--gold);font-size:14px}
-  /* Pages */
-  .pages{max-width:640px;margin:0 auto;padding:0 12px}
-  .page{margin:14px 0;border-radius:12px;overflow:hidden;
-    border:1px solid rgba(227,192,90,.45);
-    box-shadow:0 10px 26px rgba(0,0,0,.35);background:#5e0d0d;cursor:zoom-in}
-  .page img{display:block;width:100%;height:auto}
-  .page.cover{border-color:var(--gold);box-shadow:0 14px 34px rgba(0,0,0,.5)}
-  /* CTA bar */
-  .cta{position:fixed;left:0;right:0;bottom:0;z-index:40;display:flex;gap:10px;
-    padding:10px 14px;background:linear-gradient(180deg,#6e0f0f,#570a0a);
-    border-top:2px solid var(--gold-deep);box-shadow:0 -6px 18px rgba(0,0,0,.4)}
-  .cta a{flex:1;text-align:center;text-decoration:none;font-weight:800;font-size:15px;
-    padding:13px 8px;border-radius:12px;letter-spacing:.5px}
-  .cta .call{background:linear-gradient(180deg,#f2d06a,var(--gold-deep));color:#4a1010;
-    box-shadow:0 4px 0 #9b741f}
-  .cta .zalo{background:#0b1f3a;color:#9ec6ff;border:1px solid #2f5aa0}
-  /* Footer */
-  footer{text-align:center;padding:24px 18px 10px;color:#f0d49c;font-size:12.5px;line-height:1.7}
-  footer .f-brand{font-weight:800;letter-spacing:3px;color:var(--gold);font-size:16px;margin-bottom:6px}
-  /* Lightbox */
-  #lb{position:fixed;inset:0;background:rgba(10,2,2,.94);z-index:60;display:none;
-    align-items:center;justify-content:center;padding:14px}
-  #lb.on{display:flex}
-  #lb img{max-width:100%;max-height:92vh;border-radius:8px;border:1px solid var(--gold-deep)}
-  #lb .x{position:absolute;top:14px;right:16px;color:var(--gold);font-size:30px;font-weight:700}
+@font-face{font-family:'Cormorant';src:url('fonts/cormorant.woff2') format('woff2');font-weight:300 700;font-display:swap}
+@font-face{font-family:'BVP';src:url('fonts/bvp-400.woff2') format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:'BVP';src:url('fonts/bvp-500.woff2') format('woff2');font-weight:500;font-display:swap}
+@font-face{font-family:'BVP';src:url('fonts/bvp-600.woff2') format('woff2');font-weight:600;font-display:swap}
+
+:root{
+  --ink:#140709; --ink2:#1d0b0e; --wine:#3d1115;
+  --gold:#d9b366; --gold-hi:#f7e4b0; --gold-lo:#9d7627;
+  --cream:#efe2c8;
+}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  font-family:'BVP',system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+  background:var(--ink);color:var(--cream);
+  padding-bottom:calc(76px + env(safe-area-inset-bottom));
+  overflow-x:hidden;
+  -webkit-font-smoothing:antialiased;
+}
+body::before{content:'';position:fixed;inset:0;z-index:-2;
+  background:
+   radial-gradient(90% 55% at 50% 0%, #4a1419 0%, #250d11 48%, #140709 100%),
+   radial-gradient(60% 40% at 50% 100%, #3a1015 0%, rgba(20,7,9,0) 70%);}
+body::after{content:'';position:fixed;inset:0;z-index:-1;opacity:.5;pointer-events:none;
+  background-image:
+   repeating-linear-gradient(45deg, rgba(217,179,102,.035) 0 1px, transparent 1px 34px),
+   repeating-linear-gradient(-45deg, rgba(217,179,102,.035) 0 1px, transparent 1px 34px);}
+
+.gold-text{background:linear-gradient(177deg,#fffaea 0%,#f3e0ac 26%,var(--gold) 52%,#b98f3e 72%,#f6e6b8 100%);
+  -webkit-background-clip:text;background-clip:text;color:transparent}
+.kicker{font-size:10.5px;letter-spacing:5.5px;font-weight:600;color:var(--gold);text-transform:uppercase}
+
+/* ── progress + header ── */
+#bar{position:fixed;top:0;left:0;height:2px;width:0;z-index:60;
+  background:linear-gradient(90deg,var(--gold-lo),var(--gold-hi));box-shadow:0 0 10px rgba(247,228,176,.6)}
+header{position:sticky;top:0;z-index:50;padding:11px 16px calc(11px + env(safe-area-inset-top)) 16px;
+  display:flex;align-items:center;justify-content:center;
+  background:linear-gradient(180deg,rgba(20,7,9,.96),rgba(20,7,9,.82));
+  backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);
+  border-bottom:1px solid rgba(217,179,102,.3)}
+header .hb{text-align:center;line-height:1}
+header .hb .n{font-family:'Cormorant',serif;font-size:21px;font-weight:600;letter-spacing:7px}
+header .hb .s{font-size:8px;letter-spacing:4.2px;color:rgba(217,179,102,.78);margin-top:5px;font-weight:500}
+
+/* ── hero ── */
+.hero{padding:26px 16px 10px;display:flex;justify-content:center}
+.panel{position:relative;width:100%;max-width:538px;aspect-ratio:941/1672;max-height:78vh;
+  border-radius:3px;overflow:hidden;
+  box-shadow:0 26px 60px rgba(0,0,0,.6),0 0 0 1px rgba(217,179,102,.42);
+  background:#3d1115 center/cover no-repeat}
+.panel::after{content:'';position:absolute;inset:0;
+  background:linear-gradient(180deg,rgba(20,7,9,.18) 0%,rgba(20,7,9,0) 26%,rgba(20,7,9,.1) 60%,rgba(20,7,9,.5) 100%)}
+.hc{position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;align-items:center;
+  justify-content:center;text-align:center;padding:0 10%}
+.hc h1{font-family:'Cormorant',serif;font-weight:300;line-height:1.02;margin:16px 0 0;
+  font-size:clamp(38px,12.2vw,64px);letter-spacing:1px}
+.hc h1 em{display:block;font-style:normal;font-weight:600;letter-spacing:4px;
+  font-size:clamp(30px,9.4vw,50px);margin-top:4px}
+.hc .sub{font-size:12.5px;line-height:1.72;color:rgba(239,226,200,.9);margin-top:16px;max-width:290px}
+.orn{display:flex;align-items:center;gap:11px;width:200px;margin:17px 0 0}
+.orn i{flex:1;height:1px;background:linear-gradient(90deg,transparent,var(--gold))}
+.orn i+i{background:linear-gradient(90deg,var(--gold),transparent)}
+.orn b{width:6px;height:6px;border:1px solid var(--gold);transform:rotate(45deg);flex:none}
+.btn-g{margin-top:22px;display:inline-flex;align-items:center;gap:9px;
+  font-size:11px;letter-spacing:3.4px;font-weight:600;text-decoration:none;color:var(--gold-hi);
+  padding:13px 26px;border:1px solid rgba(217,179,102,.62);border-radius:2px;
+  background:rgba(20,7,9,.35);backdrop-filter:blur(3px);transition:.3s}
+.btn-g:hover{background:rgba(217,179,102,.14);border-color:var(--gold-hi)}
+
+/* ── trust strip ── */
+.strip{max-width:620px;margin:30px auto 0;padding:0 18px;
+  display:grid;grid-template-columns:repeat(3,1fr);gap:10px;text-align:center}
+.strip div{padding:15px 6px;border:1px solid rgba(217,179,102,.2);border-radius:2px;
+  background:linear-gradient(180deg,rgba(217,179,102,.055),rgba(217,179,102,0))}
+.strip svg{width:21px;height:21px;fill:var(--gold);opacity:.95}
+.strip span{display:block;margin-top:8px;font-size:10px;letter-spacing:1.6px;
+  color:rgba(239,226,200,.84);font-weight:500;line-height:1.5}
+
+/* ── section head ── */
+.sec{text-align:center;margin:46px auto 20px;max-width:620px;padding:0 18px}
+.sec h2{font-family:'Cormorant',serif;font-weight:400;font-size:33px;letter-spacing:4px;margin-top:9px}
+.rule{display:block;width:100%;max-width:400px;margin:17px auto 0;height:26px}
+.rule path,.rule line,.rule circle{vector-effect:non-scaling-stroke}
+.sec .note{font-size:11px;letter-spacing:2.4px;color:rgba(217,179,102,.72);margin-top:12px}
+
+/* ── pages ── */
+.pages{max-width:660px;margin:0 auto;padding:0 14px}
+figure{position:relative;margin:20px 0;border-radius:3px;overflow:hidden;cursor:zoom-in;
+  background:#2a0e11;box-shadow:0 14px 34px rgba(0,0,0,.5),0 0 0 1px rgba(217,179,102,.34);
+  opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+figure.in{opacity:1;transform:none}
+figure img{display:block;width:100%;height:auto;background:#2a0e11}
+figure .no{position:absolute;right:0;bottom:0;z-index:2;
+  font-size:9.5px;letter-spacing:2.6px;font-weight:600;color:var(--gold-hi);
+  padding:6px 11px;background:linear-gradient(135deg,rgba(20,7,9,0),rgba(20,7,9,.82) 55%)}
+figure::after{content:'';position:absolute;inset:5px;pointer-events:none;
+  border:1px solid rgba(217,179,102,.18)}
+
+/* ── footer ── */
+footer{max-width:620px;margin:42px auto 0;padding:0 20px 18px;text-align:center}
+footer .fb{font-family:'Cormorant',serif;font-size:27px;font-weight:600;letter-spacing:8px}
+footer .ft{font-size:9px;letter-spacing:4px;color:rgba(217,179,102,.7);margin-top:6px;font-weight:500}
+.fline{display:flex;align-items:center;justify-content:center;gap:9px;
+  font-size:12.5px;color:rgba(239,226,200,.88);margin-top:13px;line-height:1.6}
+.fline svg{width:14px;height:14px;fill:var(--gold);flex:none}
+footer .fin{margin-top:20px;padding-top:16px;border-top:1px solid rgba(217,179,102,.18);
+  font-size:10px;line-height:1.8;color:rgba(239,226,200,.45);letter-spacing:.4px}
+
+/* ── CTA ── */
+.cta{position:fixed;left:0;right:0;bottom:0;z-index:55;display:flex;gap:9px;
+  padding:11px 14px calc(11px + env(safe-area-inset-bottom));
+  background:linear-gradient(180deg,rgba(20,7,9,.82),rgba(20,7,9,.97));
+  backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+  border-top:1px solid rgba(217,179,102,.34)}
+.cta a{flex:1;display:flex;align-items:center;justify-content:center;gap:8px;
+  text-decoration:none;font-size:12px;letter-spacing:2.2px;font-weight:600;
+  padding:14px 6px;border-radius:2px;transition:.25s}
+.cta svg{width:15px;height:15px;flex:none}
+.cta .p{color:#2a0f06;border:1px solid var(--gold-hi);
+  background:linear-gradient(177deg,#fdf1cd,#e6c87f 46%,#c99f42);
+  box-shadow:0 5px 16px rgba(201,159,66,.3)}
+.cta .p svg{fill:#2a0f06}
+.cta .s{color:var(--gold-hi);border:1px solid rgba(217,179,102,.5);background:rgba(217,179,102,.07)}
+.cta .s svg{fill:var(--gold-hi)}
+.cta a:active{transform:translateY(1px)}
+
+/* ── lightbox ── */
+#lb{position:fixed;inset:0;z-index:80;background:rgba(10,3,4,.97);display:none;
+  align-items:center;justify-content:center;padding:52px 8px}
+#lb.on{display:flex}
+#lb img{max-width:100%;max-height:100%;object-fit:contain;
+  box-shadow:0 0 0 1px rgba(217,179,102,.4)}
+#lb.rot img{position:absolute;left:50%;top:50%;max-width:none;max-height:none;
+  transform:translate(-50%,-50%) rotate(90deg)}
+#lb .rt{position:absolute;top:12px;right:62px;height:40px;padding:0 13px;cursor:pointer;
+  background:rgba(217,179,102,.1);border:1px solid rgba(217,179,102,.4);color:var(--gold-hi);
+  font-size:9.5px;letter-spacing:2px;font-weight:600;border-radius:2px;font-family:'BVP',sans-serif}
+#lb .x{position:absolute;top:12px;right:14px;width:40px;height:40px;border:none;cursor:pointer;
+  background:rgba(217,179,102,.1);border:1px solid rgba(217,179,102,.4);color:var(--gold-hi);
+  font-size:22px;line-height:1;border-radius:2px}
+#lb .nv{position:absolute;top:50%;transform:translateY(-50%);width:42px;height:62px;cursor:pointer;
+  background:rgba(20,7,9,.5);border:1px solid rgba(217,179,102,.32);color:var(--gold-hi);
+  font-size:20px;border-radius:2px}
+#lb .pv{left:8px} #lb .nx{right:8px}
+#lb .ct{position:absolute;bottom:14px;left:0;right:0;text-align:center;
+  font-size:10.5px;letter-spacing:3.4px;color:var(--gold)}
+
+#top{position:fixed;right:14px;bottom:calc(84px + env(safe-area-inset-bottom));z-index:54;
+  width:40px;height:40px;border-radius:50%;display:none;align-items:center;justify-content:center;
+  background:rgba(20,7,9,.78);border:1px solid rgba(217,179,102,.4);color:var(--gold-hi);
+  cursor:pointer;backdrop-filter:blur(6px);font-size:15px}
+#top.on{display:flex}
+
+@media(min-width:720px){
+  .hc .sub{max-width:330px;font-size:13.5px}
+  .sec h2{font-size:40px}
+  figure{margin:26px 0}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto} figure{opacity:1;transform:none;transition:none}
+}
 </style>
 </head>
 <body>
+<div id="bar"></div>
+
 <header>
-  <div class="brand">DNA&nbsp;SUCCESS<small>CATALOG QUÀ TẾT 2027</small></div>
+  <div class="hb">
+    <div class="n gold-text">DNA SUCCESS</div>
+    <div class="s">CATALOG QUÀ TẾT 2027</div>
+  </div>
 </header>
 
 <section class="hero">
-  <div class="kviet">ĐINH MÙI · XUÂN 2027</div>
-  <h1>Set Quà Tết <b>Cao Cấp</b></h1>
-  <p>Bộ sưu tập quà biếu thượng hạng — hạt điều, trà, bánh, rượu vang & socola nhập khẩu.
-     Gắn kết yêu thương, trao gửi tài lộc đầu xuân.</p>
-  <div class="divider"><span>✦ ❀ ✦</span></div>
+  <div class="panel" id="panel">
+    <div class="hc">
+      <div class="kicker">Đinh Mùi · Xuân 2027</div>
+      <h1 class="gold-text">Quà Tết<em>Thượng Hạng</em></h1>
+      <div class="orn"><i></i><b></b><i></i></div>
+      <p class="sub">Bộ sưu tập quà biếu cao cấp — hạt điều, trà, bánh,
+         socola và rượu vang nhập khẩu. Trao gửi tài lộc đầu xuân.</p>
+      <a class="btn-g" href="#catalog">XEM CATALOG</a>
+    </div>
+  </div>
 </section>
+
+<section class="strip">
+  <div>
+    <svg viewBox="0 0 24 24"><path d="M20 7h-2.2a3.5 3.5 0 0 0-.6-4A3.6 3.6 0 0 0 12 3.6 3.6 3.6 0 0 0 6.8 3a3.5 3.5 0 0 0-.6 4H4a1 1 0 0 0-1 1v3h8V7h2v4h8V8a1 1 0 0 0-1-1zM4 13v7a1 1 0 0 0 1 1h6v-8H4zm9 8h6a1 1 0 0 0 1-1v-7h-7v8z"/></svg>
+    <span>Quà biếu<br>cao cấp</span>
+  </div>
+  <div>
+    <svg viewBox="0 0 24 24"><path d="M3 6h11v9H3zM15 9h3.2l2.8 3.3V15h-6zM6.5 20a2 2 0 1 1 0-4 2 2 0 0 1 0 4zm11 0a2 2 0 1 1 0-4 2 2 0 0 1 0 4z"/></svg>
+    <span>Giao hàng<br>toàn quốc</span>
+  </div>
+  <div>
+    <svg viewBox="0 0 24 24"><path d="M12 2l2.6 5.8 6.4.7-4.8 4.3 1.4 6.3L12 15.8 6.4 19.1l1.4-6.3L3 8.5l6.4-.7z"/></svg>
+    <span>Đặt theo<br>yêu cầu</span>
+  </div>
+</section>
+
+<div class="sec" id="catalog">
+  <div class="kicker">Bộ sưu tập</div>
+  <h2 class="gold-text">Catalog Quà Tết</h2>
+  <svg class="rule" viewBox="0 0 400 26" fill="none" aria-hidden="true">
+    <defs><linearGradient id="gg" x1="0" x2="1">
+      <stop offset="0" stop-color="#d9b366" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#f7e4b0"/>
+      <stop offset="1" stop-color="#d9b366" stop-opacity="0"/>
+    </linearGradient></defs>
+    <line x1="8" y1="13" x2="160" y2="13" stroke="url(#gg)" stroke-width="1"/>
+    <line x1="240" y1="13" x2="392" y2="13" stroke="url(#gg)" stroke-width="1"/>
+    <path d="M165 13c6-6 12-6 15 0-3 6-9 6-15 0zM235 13c-6-6-12-6-15 0 3 6 9 6 15 0z"
+          stroke="#d9b366" stroke-width=".9"/>
+    <g stroke="#e8cf8e" stroke-width=".9">
+      <path d="M200 5c3.1 0 5 2.1 5 4.4s-1.9 3.9-5 3.9-5-1.6-5-3.9S196.9 5 200 5z"/>
+      <path d="M200 21c-3.1 0-5-2.1-5-4.4s1.9-3.9 5-3.9 5 1.6 5 3.9-1.9 4.4-5 4.4z"/>
+      <path d="M192 13c0-3.1 2.1-5 4.4-5s3.9 1.9 3.9 5-1.6 5-3.9 5-4.4-1.9-4.4-5z"/>
+      <path d="M208 13c0 3.1-2.1 5-4.4 5s-3.9-1.9-3.9-5 1.6-5 3.9-5 4.4 1.9 4.4 5z"/>
+    </g>
+    <circle cx="200" cy="13" r="1.5" fill="#f7e4b0"/>
+  </svg>
+  <div class="note">47 TRANG · CHẠM VÀO TRANG ĐỂ XEM TO</div>
+</div>
 
 <main class="pages" id="pages"></main>
 
 <footer>
-  <div class="f-brand">DNA SUCCESS</div>
-  <div>📍 B TT 11-7 · Himlam Vạn Phúc · Hà Đông · Hà Nội</div>
-  <div>☎ 0967.057.863 &nbsp;•&nbsp; 0335.116.626</div>
-  <div style="margin-top:10px;opacity:.7;font-size:11px">Catalog Quà Tết 2027 · Giá tham khảo, liên hệ để nhận báo giá mới nhất</div>
+  <div class="fb gold-text">DNA SUCCESS</div>
+  <div class="ft">QUÀ TẾT CAO CẤP</div>
+  <div class="fline">
+    <svg viewBox="0 0 24 24"><path d="M6.6 10.8c1.4 2.8 3.8 5.2 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.2.4 2.4.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.4 0 .7-.2 1l-2.3 2.2z"/></svg>
+    <span>0967.057.863&nbsp; · &nbsp;0335.116.626</span>
+  </div>
+  <div class="fline">
+    <svg viewBox="0 0 24 24"><path d="M12 2C8.1 2 5 5.1 5 9c0 5.2 7 13 7 13s7-7.8 7-13c0-3.9-3.1-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
+    <span>B TT 11-7, Himlam Vạn Phúc, Hà Đông, Hà Nội</span>
+  </div>
+  <div class="fin">Catalog Quà Tết Đinh Mùi 2027 · Giá trên catalog là giá tham khảo,<br>
+    vui lòng liên hệ để nhận báo giá và chính sách chiết khấu mới nhất.</div>
 </footer>
 
 <nav class="cta">
-  <a class="call" href="tel:0967057863">📞 Gọi đặt quà</a>
-  <a class="zalo" href="https://zalo.me/0967057863">💬 Zalo tư vấn</a>
+  <a class="p" href="tel:0967057863">
+    <svg viewBox="0 0 24 24"><path d="M6.6 10.8c1.4 2.8 3.8 5.2 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.2.4 2.4.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.4 0 .7-.2 1l-2.3 2.2z"/></svg>
+    GỌI ĐẶT QUÀ</a>
+  <a class="s" href="https://zalo.me/0967057863" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24"><path d="M12 3C6.9 3 3 6.5 3 10.8c0 2.4 1.3 4.6 3.3 6-.1.9-.5 2.2-1.3 3.2 1.7-.3 3.3-1.1 4.3-1.8.9.2 1.8.3 2.7.3 5.1 0 9-3.5 9-7.7S17.1 3 12 3z"/></svg>
+    ZALO TƯ VẤN</a>
 </nav>
 
-<div id="lb"><span class="x">×</span><img id="lbimg" alt=""></div>
+<div id="lb">
+  <button class="x" aria-label="Đóng">×</button>
+  <button class="rt" id="rt" aria-label="Xoay trang">XOAY</button>
+  <button class="nv pv" aria-label="Trang trước">‹</button>
+  <img id="lbi" alt="">
+  <button class="nv nx" aria-label="Trang sau">›</button>
+  <div class="ct" id="lbc"></div>
+</div>
+<button id="top" aria-label="Lên đầu trang">↑</button>
 
 <script>
-  const N=47, pages=document.getElementById('pages');
-  for(let i=1;i<=N;i++){
-    const d=document.createElement('div');
-    d.className='page'+(i===1?' cover':'');
-    const img=new Image();
-    img.loading= i<=2 ? 'eager':'lazy';
-    img.src='pages/page_'+String(i).padStart(2,'0')+'.jpg';
-    img.alt='Trang '+i;
-    d.appendChild(img);
-    d.onclick=()=>{lbimg.src=img.src;lb.classList.add('on')};
-    pages.appendChild(d);
+const N = 47, pad = i => String(i).padStart(2,'0');
+const hd = i => 'pages/page_'+pad(i)+'.webp';
+const th = i => 'thumb/page_'+pad(i)+'.webp';
+
+/* nền hero + hoa văn: nạp sau để không chặn hiển thị */
+(function(){
+  const p = document.getElementById('panel');
+  const im = new Image(); im.onload = () => p.style.backgroundImage = "url('img/hero.webp')";
+  im.src = 'img/hero.webp';
+})();
+
+const wrap = document.getElementById('pages');
+const io = new IntersectionObserver(es => es.forEach(e => {
+  if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+}), {rootMargin:'120px 0px'});
+
+for (let i = 1; i <= N; i++){
+  const f = document.createElement('figure');
+  const img = new Image();
+  img.src = hd(i);
+  img.srcset = th(i)+' 741w, '+hd(i)+' 2223w';
+  img.sizes = '(max-width:700px) 100vw, 640px';
+  img.width = 2223; img.height = 1572;
+  img.loading = i <= 2 ? 'eager' : 'lazy';
+  img.decoding = 'async';
+  img.alt = 'Catalog quà Tết DNA SUCCESS — trang ' + i;
+  f.appendChild(img);
+  const n = document.createElement('div');
+  n.className = 'no'; n.textContent = pad(i) + ' / ' + N;
+  f.appendChild(n);
+  f.onclick = () => open_(i);
+  wrap.appendChild(f);
+  io.observe(f);
+}
+
+/* lightbox */
+const lb = document.getElementById('lb'), lbi = document.getElementById('lbi'),
+      lbc = document.getElementById('lbc');
+let cur = 1, rot = false;
+/* trang catalog nằm ngang: trên máy dọc thì xoay 90° cho chữ to gấp đôi */
+function fit(){
+  if (rot){
+    lb.classList.add('rot');
+    lbi.style.width  = (innerHeight - 104) + 'px';
+    lbi.style.height = (innerWidth  - 16)  + 'px';
+  } else {
+    lb.classList.remove('rot');
+    lbi.style.width = ''; lbi.style.height = '';
   }
-  const lb=document.getElementById('lb'),lbimg=document.getElementById('lbimg');
-  lb.onclick=()=>lb.classList.remove('on');
+}
+function open_(i){ cur = i; lbi.src = hd(i); lbc.textContent = 'TRANG ' + pad(i) + ' / ' + N;
+  rot = innerHeight > innerWidth; fit();
+  lb.classList.add('on'); document.body.style.overflow = 'hidden'; }
+function close_(){ lb.classList.remove('on'); document.body.style.overflow = ''; }
+document.getElementById('rt').onclick = e => { e.stopPropagation(); rot = !rot; fit(); };
+addEventListener('resize', () => { if (lb.classList.contains('on')) fit(); });
+function go(d){ cur = (cur - 1 + d + N) % N + 1; open_(cur); }
+lb.querySelector('.x').onclick = close_;
+lb.querySelector('.pv').onclick = e => { e.stopPropagation(); go(-1); };
+lb.querySelector('.nx').onclick = e => { e.stopPropagation(); go(1); };
+lb.onclick = e => { if (e.target === lb || e.target === lbi) close_(); };
+addEventListener('keydown', e => {
+  if (!lb.classList.contains('on')) return;
+  if (e.key === 'Escape') close_();
+  if (e.key === 'ArrowLeft') go(-1);
+  if (e.key === 'ArrowRight') go(1);
+});
+let sx = 0;
+lb.addEventListener('touchstart', e => sx = e.touches[0].clientX, {passive:true});
+lb.addEventListener('touchend', e => {
+  const dx = e.changedTouches[0].clientX - sx;
+  if (Math.abs(dx) > 55) go(dx < 0 ? 1 : -1);
+}, {passive:true});
+
+/* thanh tiến độ + nút lên đầu */
+const bar = document.getElementById('bar'), top_ = document.getElementById('top');
+top_.onclick = () => scrollTo({top:0, behavior:'smooth'});
+addEventListener('scroll', () => {
+  const h = document.documentElement.scrollHeight - innerHeight;
+  bar.style.width = (h > 0 ? scrollY / h * 100 : 0) + '%';
+  top_.classList.toggle('on', scrollY > 900);
+}, {passive:true});
 </script>
 </body>
 </html>
