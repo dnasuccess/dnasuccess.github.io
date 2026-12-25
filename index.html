@@ -42,7 +42,7 @@ header{position:sticky;top:0;z-index:60;text-align:center;
   background:linear-gradient(180deg,rgba(45,1,4,.97),rgba(45,1,4,.86));
   backdrop-filter:blur(13px);-webkit-backdrop-filter:blur(13px);
   border-bottom:1px solid rgba(216,178,95,.3)}
-header .bd{font-size:21px;font-weight:600;letter-spacing:8px;line-height:1}
+header .bd{display:block;width:100%;font-family:'Cormorant',Georgia,serif;font-size:21px;font-weight:600;letter-spacing:8px;line-height:1;cursor:pointer;background:none;border:0;padding:0}
 .tagrow{display:flex;align-items:center;justify-content:center;gap:10px;margin:7px auto 0;max-width:290px}
 .tagrow i{flex:1;height:1px;background:linear-gradient(90deg,transparent,rgba(216,178,95,.75))}
 .tagrow i+i{background:linear-gradient(90deg,rgba(216,178,95,.75),transparent)}
@@ -149,8 +149,6 @@ header .bd{font-size:21px;font-weight:600;letter-spacing:8px;line-height:1}
 .ar{width:13px;height:8px;stroke:currentColor;stroke-width:1.5;fill:none;
   stroke-linecap:round;stroke-linejoin:round;vertical-align:middle;margin-left:8px}
 .ar.dn{transform:rotate(90deg)} .ar.up{transform:rotate(-90deg)}
-#top svg{width:13px;height:8px;stroke:currentColor;stroke-width:1.5;fill:none;
-  stroke-linecap:round;stroke-linejoin:round;transform:rotate(-90deg)}
 .togg{text-align:center;margin-top:15px}
 .togg button{font-family:'BVP',sans-serif;cursor:pointer;font-size:9.5px;letter-spacing:2.6px;
   font-weight:600;color:var(--gold-hi);padding:13px 22px;
@@ -258,11 +256,6 @@ footer .fin{margin-top:19px;padding-top:15px;border-top:1px solid rgba(216,178,9
 #lb .ct{position:absolute;bottom:14px;left:0;right:0;text-align:center;
   font-size:10px;letter-spacing:3.2px;color:var(--gold)}
 
-#top{position:fixed;right:14px;bottom:calc(82px + env(safe-area-inset-bottom));z-index:64;
-  width:38px;height:38px;display:none;align-items:center;justify-content:center;cursor:pointer;
-  background:rgba(45,1,4,.8);border:1px solid rgba(216,178,95,.45);color:var(--gold-hi);
-  backdrop-filter:blur(6px);font-size:15px}
-#top.on{display:flex}
 
 @media(min-width:700px){
   .hframe{min-height:470px}
@@ -281,7 +274,7 @@ footer .fin{margin-top:19px;padding-top:15px;border-top:1px solid rgba(216,178,9
 <div id="bar"></div>
 
 <header>
-  <div class="bd ser gt">DNA SUCCESS</div>
+  <button class="bd ser gt" id="totop" type="button" aria-label="Lên đầu trang">DNA SUCCESS</button>
   <div class="tagrow"><i></i><span>QUÀ TẾT DOANH NGHIỆP CAO CẤP</span><i></i></div>
 </header>
 
@@ -399,7 +392,6 @@ footer .fin{margin-top:19px;padding-top:15px;border-top:1px solid rgba(216,178,9
   <button class="nv nx" aria-label="Trang sau">›</button>
   <div class="ct" id="lbc"></div>
 </div>
-<button id="top" aria-label="Lên đầu trang"><svg viewBox="0 0 16 10"><path d="M0 5h13M9 1l4 4-4 4"/></svg></button>
 
 <div id="sh"><div id="shb"></div></div>
 
@@ -578,12 +570,11 @@ lb.addEventListener('touchend', e => {
   if (Math.abs(dx) > 55) go(dx < 0 ? 1 : -1);
 }, {passive:true});
 
-const bar = document.getElementById('bar'), top_ = document.getElementById('top');
-top_.onclick = () => scrollTo({top:0, behavior:'smooth'});
+const bar = document.getElementById('bar');
+document.getElementById('totop').onclick = () => scrollTo({top:0, behavior:'smooth'});
 addEventListener('scroll', () => {
   const h = document.documentElement.scrollHeight - innerHeight;
   bar.style.width = (h > 0 ? scrollY / h * 100 : 0) + '%';
-  top_.classList.toggle('on', scrollY > 900);
   askSweep();
 }, {passive:true});
 </script>
